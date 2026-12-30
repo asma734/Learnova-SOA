@@ -1,0 +1,277 @@
+{
+  "1-5": {
+    "id": "2sQ9xiEAXNo",
+    "title": "Ten Steps to Mastering the Fetch API",
+    "topic": "HTTP REST API fetch promises"
+  },
+  "1-3": {
+    "id": "0fy9TCcX8Uc",
+    "title": "DOM Events - Beau teaches JavaScript",
+    "topic": "JavaScript DOM events"
+  },
+  "1-1": {
+    "id": "kX3TfdUqpuU",
+    "title": "Semantic HTML Tags | HTML5 Semantic Elements Tutorial",
+    "topic": "HTML semantic structure"
+  },
+  "1-4": {
+    "id": "4pO-HcG2igk",
+    "title": "Full React Tutorial #8 - Using State (useState hook)",
+    "topic": "React components state hooks"
+  },
+  "1-2": {
+    "id": "nbsz6muQRT4",
+    "title": "Learn CSS Flexbox in 2 Hours – Tutorial for Beginners",
+    "topic": "CSS responsive layouts flexbox grid"
+  },
+  "2-5": {
+    "id": "RyGFEmimwoM",
+    "title": "Usability Testing Tips & Tools: Powerful UX Research Method",
+    "topic": "usability testing UX"
+  },
+  "2-1": {
+    "id": "bAARmsv1tms",
+    "title": "UX Research - Get Started With Qualitative User Research (2023)",
+    "topic": "UX user research interviews"
+  },
+  "2-4": {
+    "id": "JgjGff40eik",
+    "title": "Figma for Edu: Prototyping deep dive in Figma Design",
+    "topic": "interactive prototyping Figma"
+  },
+  "2-3": {
+    "id": "pN92rnO_n5U",
+    "title": "How to Design a Website – A UX Wireframe Tutorial",
+    "topic": "wireframing design principles"
+  },
+  "2-2": {
+    "id": "NSTTBGqHUZg",
+    "title": "How to perform Card Sorting?",
+    "topic": "information architecture card sorting"
+  },
+  "3-1": {
+    "id": "3fsy2oheRdg",
+    "title": "Machine Learning Basics: Supervised v Unsupervised",
+    "topic": "machine learning supervised unsupervised introduction"
+  },
+  "3-3": {
+    "id": "L5CR-k2ROu4",
+    "title": "Tokenization in NLP: Basics to Advanced Techniques | Natural Language Processing | Community Webinar",
+    "topic": "natural language processing tokenization embeddings"
+  },
+  "3-4": {
+    "id": "nzs8LB8Il-s",
+    "title": "Precision, Recall, Confusion Matrix | Model Evaluation in ML",
+    "topic": "machine learning model evaluation precision recall"
+  },
+  "3-2": {
+    "id": "dPWYUELwIdM",
+    "title": "How Deep Neural Networks Work - Full Course for Beginners",
+    "topic": "neural networks deep learning basics"
+  },
+  "3-5": {
+    "id": "y7TgmbCCWag",
+    "title": "Overfitting Explained: Why Your Model Is Not Generalizing",
+    "topic": "machine learning model training overfitting"
+  },
+  "4-1": {
+    "id": "cQT33yu9pY8",
+    "title": "Python Variables - Python Tutorial for Beginners with Examples | Mosh",
+    "topic": "Python variables data types beginners"
+  },
+  "4-5": {
+    "id": "Uh2ebFW8OYM",
+    "title": "Python Tutorial: File Objects - Reading and Writing to Files",
+    "topic": "Python reading writing files"
+  },
+  "4-4": {
+    "id": "beA8IsY3mQs",
+    "title": "Collections | Python for Beginners [25 of 44]",
+    "topic": "Python lists dictionaries collections"
+  },
+  "4-2": {
+    "id": "DZwmZ8Usvnk",
+    "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
+    "topic": "Python if else loops beginners"
+  },
+  "4-3": {
+    "id": "NZMBVkTP3LA",
+    "title": "Python Functions for Beginners | Python tutorial",
+    "topic": "Python functions parameters return"
+  },
+  "5-3": {
+    "id": "axSTGczvYIE",
+    "title": "Matplotlib Mega-Tutorial - Data visualization in Python",
+    "topic": "data visualization matplotlib charts"
+  },
+  "5-5": {
+    "id": "Avo19Xh4jNw",
+    "title": "Exploratory Data Analysis in Python for Beginners",
+    "topic": "data analysis exploratory data analysis workflow"
+  },
+  "5-4": {
+    "id": "xLdvMG5qAmo",
+    "title": "Linear Regression in Machine Learning | Linear Regression Tutorial [With Project] | Intellipaat",
+    "topic": "linear regression data science"
+  },
+  "5-2": {
+    "id": "bDhvCp3_lYw",
+    "title": "Data Cleaning in Pandas | Python Pandas Tutorials",
+    "topic": "pandas data cleaning missing values"
+  },
+  "5-1": {
+    "id": "SzZ6GpcfoQY",
+    "title": "Calculating the Mean, Variance and Standard Deviation",
+    "topic": "statistics mean variance standard deviation"
+  },
+  "6-4": {
+    "id": "d6WC5n9G_sM",
+    "title": "Kubernetes Course - Full Beginners Tutorial (Containerize Your Apps!)",
+    "topic": "Kubernetes pods deployments introduction"
+  },
+  "6-2": {
+    "id": "mQP0wqNT_DI",
+    "title": "Virtual Machines explained in 15 Mins",
+    "topic": "virtual machines virtualization explained"
+  },
+  "6-5": {
+    "id": "Lkmok3yPqFM",
+    "title": "Serverless Computing For Beginners | What is Serverless Computing | Cloud Computing | Great Learning",
+    "topic": "serverless functions cloud computing introduction"
+  },
+  "6-3": {
+    "id": "17Bl31rlnRM",
+    "title": "Docker Tutorial for Beginners - What is Docker? Introduction to Containers",
+    "topic": "Docker containers images introduction"
+  },
+  "6-1": {
+    "id": "-r4efSMztyI",
+    "title": "Introduction to Cloud Computing - the Basics SaaS, PaaS, IaaS and more",
+    "topic": "cloud computing IaaS PaaS SaaS explained"
+  },
+  "8-5": {
+    "id": "uCbHxLA9t9E",
+    "title": "Keeping it local: Managing a Flutter app's data",
+    "topic": "mobile app local data persistence tutorial"
+  },
+  "8-2": {
+    "id": "9U_JT9NoL2s",
+    "title": "Mobile design & layout (Lesson 1.2)",
+    "topic": "mobile app layout responsive design"
+  },
+  "8-1": {
+    "id": "FjrKMcnKahY",
+    "title": "Android App Development Tutorial for Beginners - Your First App",
+    "topic": "mobile app development lifecycle introduction"
+  },
+  "8-3": {
+    "id": "Kd02qR_LyA0",
+    "title": "WWDC22: Explore navigation design for iOS | Apple",
+    "topic": "mobile app navigation patterns"
+  },
+  "8-4": {
+    "id": "g68InzYKXN0",
+    "title": "Managing State in React Native w/ Context & Hooks",
+    "topic": "React Native state management hooks"
+  },
+  "9-4": {
+    "id": "XmTt4iGY7Ok",
+    "title": "Digital Marketing Analytics Full Course 2026 | Measure & Optimize Campaigns | Simplilearn",
+    "topic": "digital marketing analytics conversion rate"
+  },
+  "9-2": {
+    "id": "DSOfPEyeMNg",
+    "title": "How to Create a Content Marketing Strategy",
+    "topic": "content marketing strategy planning"
+  },
+  "9-5": {
+    "id": "R8m1IjTwUo8",
+    "title": "Measurement vs. Attribution in Digital Marketing (EXPLAINED)",
+    "topic": "digital marketing campaign measurement attribution"
+  },
+  "9-3": {
+    "id": "DvwS7cV9GmQ",
+    "title": "SEO For Beginners: A Basic Search Engine Optimization Tutorial for Higher Google Rankings",
+    "topic": "SEO search engine optimization fundamentals"
+  },
+  "9-1": {
+    "id": "Vu5i4_bGJto",
+    "title": "Segmentation, Targeting and Positioning | Marketing | Tashfeen F. Saeed",
+    "topic": "digital marketing segmentation targeting positioning"
+  },
+  "10-3": {
+    "id": "10lKVagFwaw",
+    "title": "Shutter Speed & Movement made EASY - Photography Course 6/10",
+    "topic": "photography shutter speed motion"
+  },
+  "10-4": {
+    "id": "55d_n_zpSXo",
+    "title": "Photography Composition :: Rule of Thirds",
+    "topic": "photography composition rule of thirds"
+  },
+  "10-1": {
+    "id": "_krYKDYURQ4",
+    "title": "Photography Basics (Part 1): The Exposure Triangle Explained 📸",
+    "topic": "photography exposure triangle basics"
+  },
+  "10-5": {
+    "id": "AXjx4sFtVxI",
+    "title": "How To Analyze Light In Photos: Portrait Photography!",
+    "topic": "photography light direction portrait lighting"
+  },
+  "10-2": {
+    "id": "EdxKl5np9KE",
+    "title": "Aperture & Depth of Field made EASY - Photography Course 5/10",
+    "topic": "photography aperture depth of field"
+  },
+  "11-1": {
+    "id": "ReM1uqmVfP0",
+    "title": "Strategyzer's Value Proposition Canvas Explained",
+    "topic": "entrepreneurship value proposition business model canvas"
+  },
+  "11-5": {
+    "id": "xxjbxk8dUqI",
+    "title": "The Lean Approach: Minimum Viable Products",
+    "topic": "entrepreneurship minimum viable product experiments"
+  },
+  "11-2": {
+    "id": "_M6fG-_Lybc",
+    "title": "Customer Discovery Basics",
+    "topic": "entrepreneurship market research customer discovery"
+  },
+  "11-3": {
+    "id": "pnKqFIEQxMc",
+    "title": "Business Model Canvas Revenue Streams and Pricing",
+    "topic": "business model revenue streams unit economics"
+  },
+  "11-4": {
+    "id": "FVP1tF0P3BI",
+    "title": "Start-Up Financials: Cash Flow Forecast",
+    "topic": "startup financial planning cash flow break even"
+  },
+  "12-1": {
+    "id": "8wivxwizMoU",
+    "title": "Learn Story Structure: Creative Writing Lessons by the Write Channel",
+    "topic": "creative writing story structure plot"
+  },
+  "12-2": {
+    "id": "YT9rCcH4vkU",
+    "title": "Character Writing 101: Building a Character From Scratch! | Narrative Academy",
+    "topic": "fiction writing character development"
+  },
+  "12-3": {
+    "id": "tCZSndWrZZM",
+    "title": "How to Write GREAT Dialogue",
+    "topic": "creative writing dialogue techniques"
+  },
+  "12-4": {
+    "id": "B5vEfuLS2Qc",
+    "title": "First person vs. Second person vs. Third person - Rebekah Bergman",
+    "topic": "creative writing point of view narrative voice"
+  },
+  "12-5": {
+    "id": "-Q31aENPBJI",
+    "title": "How to turn your messy first draft into something actually worth reading",
+    "topic": "creative writing revision editing process"
+  }
+}

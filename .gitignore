@@ -1,0 +1,22 @@
+.runtime-logs/
+
+.local-data/
+.backups/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+**/.auth-secret
+
+# Local databases, logs, temporary files and build outputs
+**/node_modules/
+**/target/
+**/.output/
+**/.wrangler/
+**/dist/
+**/data/*.mv.db
+**/data/*.trace.db
+**/data/*.lock.db
+*.log
+tmp/

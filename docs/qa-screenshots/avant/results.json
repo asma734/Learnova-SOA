@@ -1,0 +1,1357 @@
+{
+  "label": "avant",
+  "pages": [
+    {
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Your next chapter starts here | Learnova",
+      "heading": "Your next chapterstarts with learning."
+    },
+    {
+      "route": "/dashboard",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Your learning journey | Learnova",
+      "heading": "Welcome back, Emma 👋"
+    },
+    {
+      "route": "/courses",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Explore courses | Learnova",
+      "heading": "Find your next spark."
+    },
+    {
+      "route": "/courses/1",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Discover your next course | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/register",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Student profile | Learnova",
+      "heading": "Create a student profile"
+    },
+    {
+      "route": "/my-learning",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "My learning | Learnova",
+      "heading": "Your next chapters."
+    },
+    {
+      "route": "/learn/1/1",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "One lesson closer | Learnova",
+      "heading": "Welcome to your next chapter"
+    },
+    {
+      "route": "/quiz/1",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Your knowledge in action | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/progress",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Look how far you’ve come | Learnova",
+      "heading": "Look how far you’ve come."
+    },
+    {
+      "route": "/certificates",
+      "width": 1440,
+      "height": 900,
+      "status": 200,
+      "viewport": 1440,
+      "document": 1440,
+      "body": 1440,
+      "title": "Your certificates | Learnova",
+      "heading": "Your certificates"
+    },
+    {
+      "route": "/",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Your next chapter starts here | Learnova",
+      "heading": "Your next chapterstarts with learning."
+    },
+    {
+      "route": "/dashboard",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Your learning journey | Learnova",
+      "heading": "Welcome back, Emma 👋"
+    },
+    {
+      "route": "/courses",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Explore courses | Learnova",
+      "heading": "Find your next spark."
+    },
+    {
+      "route": "/courses/1",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Discover your next course | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/register",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Student profile | Learnova",
+      "heading": "Create a student profile"
+    },
+    {
+      "route": "/my-learning",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "My learning | Learnova",
+      "heading": "Your next chapters."
+    },
+    {
+      "route": "/learn/1/1",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "One lesson closer | Learnova",
+      "heading": "Welcome to your next chapter"
+    },
+    {
+      "route": "/quiz/1",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Your knowledge in action | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/progress",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Look how far you’ve come | Learnova",
+      "heading": "Look how far you’ve come."
+    },
+    {
+      "route": "/certificates",
+      "width": 1366,
+      "height": 768,
+      "status": 200,
+      "viewport": 1366,
+      "document": 1366,
+      "body": 1366,
+      "title": "Your certificates | Learnova",
+      "heading": "Your certificates"
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Your next chapter starts here | Learnova",
+      "heading": "Your next chapterstarts with learning."
+    },
+    {
+      "route": "/dashboard",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Your learning journey | Learnova",
+      "heading": "Welcome back, Emma 👋"
+    },
+    {
+      "route": "/courses",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Explore courses | Learnova",
+      "heading": "Find your next spark."
+    },
+    {
+      "route": "/courses/1",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Discover your next course | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/register",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Student profile | Learnova",
+      "heading": "Create a student profile"
+    },
+    {
+      "route": "/my-learning",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "My learning | Learnova",
+      "heading": "Your next chapters."
+    },
+    {
+      "route": "/learn/1/1",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "One lesson closer | Learnova",
+      "heading": "Welcome to your next chapter"
+    },
+    {
+      "route": "/quiz/1",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Your knowledge in action | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/progress",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Look how far you’ve come | Learnova",
+      "heading": "Look how far you’ve come."
+    },
+    {
+      "route": "/certificates",
+      "width": 768,
+      "height": 1024,
+      "status": 200,
+      "viewport": 768,
+      "document": 768,
+      "body": 768,
+      "title": "Your certificates | Learnova",
+      "heading": "Your certificates"
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 412,
+      "body": 412,
+      "title": "Your next chapter starts here | Learnova",
+      "heading": "Your next chapterstarts with learning."
+    },
+    {
+      "route": "/dashboard",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Your learning journey | Learnova",
+      "heading": "Welcome back, Emma 👋"
+    },
+    {
+      "route": "/courses",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Explore courses | Learnova",
+      "heading": "Find your next spark."
+    },
+    {
+      "route": "/courses/1",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Discover your next course | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/register",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Student profile | Learnova",
+      "heading": "Create a student profile"
+    },
+    {
+      "route": "/my-learning",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "My learning | Learnova",
+      "heading": "Your next chapters."
+    },
+    {
+      "route": "/learn/1/1",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "One lesson closer | Learnova",
+      "heading": "Welcome to your next chapter"
+    },
+    {
+      "route": "/quiz/1",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Your knowledge in action | Learnova",
+      "heading": "Complete Web Development"
+    },
+    {
+      "route": "/progress",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Look how far you’ve come | Learnova",
+      "heading": "Look how far you’ve come."
+    },
+    {
+      "route": "/certificates",
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "viewport": 390,
+      "document": 390,
+      "body": 390,
+      "title": "Your certificates | Learnova",
+      "heading": "Your certificates"
+    }
+  ],
+  "console_errors": [
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: the server responded with a status of 404 ()",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "http_errors": [
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5a0f6b9b-98c8-426b-a454-2cc9c8db92b0/learnova-hero.png"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/799a9803-4490-4ea0-8833-7e9bb8a2deaa/learnova-course-3.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4bf46ca9-3ccd-45e6-9931-cdd5e4bb03f3/learnova-course-4.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/1a24d853-8ee5-404f-9001-8b05ef212ff0/learnova-course-5.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/88b05776-a423-49fa-8051-7fcf590a0dc7/learnova-course-6.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/277157d8-09ec-44be-a0f8-824aaa54d7fe/learnova-course-7.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/0b29225f-ea65-4095-8537-4b5b40c37f05/learnova-course-8.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/2170b34f-78b5-4436-97ff-e635dc886ef8/learnova-course-9.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5582a662-228f-42aa-8644-77bc61fa4162/learnova-course-10.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/288bae9c-c3ed-4298-86f0-3438b58a929a/learnova-course-11.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/1"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5a0f6b9b-98c8-426b-a454-2cc9c8db92b0/learnova-hero.png"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/799a9803-4490-4ea0-8833-7e9bb8a2deaa/learnova-course-3.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4bf46ca9-3ccd-45e6-9931-cdd5e4bb03f3/learnova-course-4.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/1a24d853-8ee5-404f-9001-8b05ef212ff0/learnova-course-5.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/88b05776-a423-49fa-8051-7fcf590a0dc7/learnova-course-6.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/277157d8-09ec-44be-a0f8-824aaa54d7fe/learnova-course-7.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/0b29225f-ea65-4095-8537-4b5b40c37f05/learnova-course-8.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/2170b34f-78b5-4436-97ff-e635dc886ef8/learnova-course-9.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5582a662-228f-42aa-8644-77bc61fa4162/learnova-course-10.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/288bae9c-c3ed-4298-86f0-3438b58a929a/learnova-course-11.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5a0f6b9b-98c8-426b-a454-2cc9c8db92b0/learnova-hero.png"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/799a9803-4490-4ea0-8833-7e9bb8a2deaa/learnova-course-3.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4bf46ca9-3ccd-45e6-9931-cdd5e4bb03f3/learnova-course-4.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/1a24d853-8ee5-404f-9001-8b05ef212ff0/learnova-course-5.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/88b05776-a423-49fa-8051-7fcf590a0dc7/learnova-course-6.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/277157d8-09ec-44be-a0f8-824aaa54d7fe/learnova-course-7.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/0b29225f-ea65-4095-8537-4b5b40c37f05/learnova-course-8.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/2170b34f-78b5-4436-97ff-e635dc886ef8/learnova-course-9.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5582a662-228f-42aa-8644-77bc61fa4162/learnova-course-10.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/288bae9c-c3ed-4298-86f0-3438b58a929a/learnova-course-11.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/5a0f6b9b-98c8-426b-a454-2cc9c8db92b0/learnova-hero.png"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/799a9803-4490-4ea0-8833-7e9bb8a2deaa/learnova-course-3.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/3"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:59698/api/progress/1/2"
+    }
+  ],
+  "page_errors": [],
+  "workflow_error": "Locator.click: Error: strict mode violation: get_by_role(\"link\", name=\"Explore courses\") resolved to 3 elements:\n    1) <a href=\"/courses\" data-tsd-source=\"/src/components/learnova/common.tsx:14:346\">Explore Courses</a> aka get_by_role(\"link\", name=\"Explore Courses\", exact=True)\n    2) <a href=\"/courses\" class=\"btn primary\" data-tsd-source=\"/src/routes/register.tsx:33:9\">Explore courses</a> aka get_by_test_id(\"app-ready\").get_by_role(\"link\", name=\"Explore courses\")\n    3) <a href=\"/courses\" data-tsd-source=\"/src/components/learnova/common.tsx:15:277\">Explore courses</a> aka get_by_role(\"contentinfo\").get_by_role(\"link\", name=\"Explore courses\")\n\nCall log:\n  - waiting for get_by_role(\"link\", name=\"Explore courses\")\n"
+}

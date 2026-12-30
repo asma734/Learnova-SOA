@@ -1,0 +1,887 @@
+{
+  "info": {
+    "name": "Learnova SOA",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Collection complète de test de la plateforme SOA Learnova (Auth JWT/PBKDF2, 5 microservices REST Java/JPA/H2, service SOAP/WSDL Java/JPA/H2). Utilise des ressources temporaires et nettoie ses données d'exemple."
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{authToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "if (!pm.collectionVariables.get('testPassword')) {",
+          "  pm.collectionVariables.set('testPassword', 'Learnova-' + Date.now() + 'A9');",
+          "}"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    { "key": "testEmail", "value": "postman.student@learnova.test" },
+    { "key": "testPassword", "value": "" },
+    { "key": "authToken", "value": "" },
+    { "key": "authUserId", "value": "" },
+    { "key": "certificateCode", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "01. auth — accès protégé sans token (401)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8092/api/courses"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 401 sans authentification\", () => pm.response.to.have.status(401));",
+              "pm.test(\"Message JSON d'erreur\", () => pm.expect(pm.response.json()).to.have.property(\"error\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "02. auth — inscription étudiant (register)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8091/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Étudiant Postman\",\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"{{testPassword}}\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "prerequest",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.collectionVariables.set(\"testEmail\", \"postman.\" + Date.now() + \"@learnova.test\");"
+            ]
+          }
+        },
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Profil JSON sans mot de passe\", () => {",
+              "  const body = pm.response.json();",
+              "  pm.expect(body).to.have.property(\"id\");",
+              "  pm.expect(body).to.have.property(\"email\");",
+              "  pm.expect(body).to.not.have.property(\"passwordHash\");",
+              "  pm.collectionVariables.set(\"authUserId\", body.id);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "03. auth — inscription doublon (409)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8091/api/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Doublon\",\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"{{testPassword}}\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 409 email déjà utilisé\", () => pm.response.to.have.status(409));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "04. auth — connexion mot de passe invalide (401)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8091/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"WrongPassword1\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 401\", () => pm.response.to.have.status(401));",
+              "pm.test(\"Message Invalid email or password\", () => pm.expect(pm.response.json().error).to.eql(\"Invalid email or password.\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "05. auth — connexion valide et récupération JWT (login)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8091/api/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"{{testEmail}}\",\n  \"password\": \"{{testPassword}}\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"JWT et utilisateur retournés\", () => {",
+              "  const body = pm.response.json();",
+              "  pm.expect(body).to.have.property(\"token\");",
+              "  pm.expect(body.user).to.have.property(\"id\");",
+              "  pm.collectionVariables.set(\"authToken\", body.token);",
+              "  pm.collectionVariables.set(\"authUserId\", body.user.id);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "06. auth — profil courant (me)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8091/api/auth/me"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Email correspondant\", () => pm.expect(pm.response.json().email).to.eql(pm.collectionVariables.get(\"testEmail\")));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "07. users — lecture de son propre profil",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8091/api/users/{{authUserId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Champs JSON\", () => { const b = pm.response.json(); pm.expect(b).to.have.property(\"id\"); pm.expect(b).to.have.property(\"name\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "08. users — accès autre étudiant interdit (403)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8091/api/users/1"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 403\", () => pm.response.to.have.status(403));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "09. users — modification de son profil",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8091/api/users/{{authUserId}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"{{authUserId}}\",\n  \"name\": \"Étudiant Postman Modifié\",\n  \"email\": \"{{testEmail}}\",\n  \"role\": \"student\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Nom mis à jour\", () => pm.expect(pm.response.json().name).to.eql(\"Étudiant Postman Modifié\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "10. courses — liste",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8092/api/courses"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Liste JSON\", () => pm.expect(pm.response.json()).to.be.an(\"array\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "11. courses — création",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8092/api/courses",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"example-course\",\n  \"title\": \"Cours exemple SOA\",\n  \"instructor\": \"Enseignant\",\n  \"category\": \"Development\",\n  \"level\": \"Beginner\",\n  \"hours\": 2,\n  \"rating\": 4.8,\n  \"image\": \"\",\n  \"color\": \"lavender\",\n  \"description\": \"Cours de validation Postman\",\n  \"lessons\": [\n    { \"id\": \"1\", \"title\": \"Introduction\", \"minutes\": 5, \"content\": \"Contenu 1\" }\n  ]\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Cours créé\", () => pm.expect(pm.response.json().id).to.eql(\"example-course\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "12. courses — lecture",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8092/api/courses/example-course"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "13. courses — modification",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8092/api/courses/example-course",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"example-course\",\n  \"title\": \"Cours exemple SOA (MAJ)\",\n  \"instructor\": \"Enseignant\",\n  \"category\": \"Development\",\n  \"level\": \"Beginner\",\n  \"hours\": 3,\n  \"rating\": 4.9,\n  \"image\": \"\",\n  \"color\": \"lavender\",\n  \"description\": \"Cours mis à jour\",\n  \"lessons\": [\n    { \"id\": \"1\", \"title\": \"Introduction\", \"minutes\": 5, \"content\": \"Contenu 1\" }\n  ]\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Titre mis à jour\", () => pm.expect(pm.response.json().title).to.eql(\"Cours exemple SOA (MAJ)\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "14. enrollments — liste",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8093/api/enrollments"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Liste JSON\", () => pm.expect(pm.response.json()).to.be.an(\"array\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "15. enrollments — création",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8093/api/enrollments",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"example-enrollment-{{authUserId}}\",\n  \"studentId\": \"{{authUserId}}\",\n  \"courseId\": \"example-course\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "16. enrollments — lecture",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8093/api/enrollments/example-enrollment-{{authUserId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "17. quizzes — liste",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8094/api/quizzes"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "18. quizzes — création",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8094/api/quizzes",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id\": \"example-course\",\n  \"questions\": [\n    { \"id\": \"q1\", \"prompt\": \"REST utilise HTTP ?\", \"options\": [\"Oui\", \"Non\"], \"correct\": 0 }\n  ]\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "19. quizzes — lecture",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8094/api/quizzes/example-course"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "20. quizzes — modification",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8094/api/quizzes/example-course",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"questions\": [\n    { \"id\": \"q1\", \"prompt\": \"REST et SOAP coexistent en SOA ?\", \"options\": [\"Oui\", \"Non\"], \"correct\": 0 }\n  ]\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "21. progress — liste",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/progress"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "22. progress — création",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8085/api/progress",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"{{authUserId}}\",\n  \"courseId\": \"example-course\",\n  \"totalLessons\": 1\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "23. progress — lecture",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/progress/{{authUserId}}/example-course"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "24. progress — leçon terminée",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/progress/{{authUserId}}/example-course/lessons/1"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Progression 100%\", () => pm.expect(pm.response.json().completed).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "25. quiz — tentative et score",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8094/api/quizzes/example-course/attempts",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"{{authUserId}}\",\n  \"answers\": { \"q1\": 0 }\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Score 100 et quiz réussi\", () => { const b = pm.response.json(); pm.expect(b.score).to.eql(100); pm.expect(b.passed).to.eql(true); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "26. certificats — émission (REST -> SOAP)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "http://127.0.0.1:8085/api/certificates",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"studentId\": \"{{authUserId}}\",\n  \"courseId\": \"example-course\"\n}",
+          "options": { "raw": { "language": "json" } }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 201\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Code certificat retourné\", () => {",
+              "  const b = pm.response.json();",
+              "  pm.expect(b).to.have.property(\"code\");",
+              "  pm.collectionVariables.set(\"certificateCode\", b.code);",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "27. certificats — liste étudiant",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/certificates?studentId={{authUserId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Liste JSON\", () => pm.expect(pm.response.json()).to.be.an(\"array\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "28. certificats — vérification publique valide (sans auth)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/certificates/verify/{{certificateCode}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Certificat valide sans fuite studentId\", () => {",
+              "  const b = pm.response.json();",
+              "  pm.expect(b.valid).to.eql(true);",
+              "  pm.expect(b.status).to.eql(\"VALID\");",
+              "  pm.expect(b.certificate).to.not.have.property(\"studentId\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "29. certificats — vérification code introuvable (sans auth)",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/certificates/verify/nonexistent-code-9999"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Statut NOT_FOUND\", () => {",
+              "  const b = pm.response.json();",
+              "  pm.expect(b.valid).to.eql(false);",
+              "  pm.expect(b.status).to.eql(\"NOT_FOUND\");",
+              "});"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "30. soap — contrat WSDL accessible",
+      "request": {
+        "auth": { "type": "noauth" },
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8086/certificates?wsdl"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"WSDL contient CertificateService\", () => pm.expect(pm.response.text()).to.include(\"CertificateService\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "31. progress — leçon invalide (400)",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/progress/{{authUserId}}/example-course/lessons/999"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "32. courses — ressource absente (404)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8092/api/courses/example-absent"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 404\", () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "33. progress — suppression exemple",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://127.0.0.1:8085/api/progress/{{authUserId}}/example-course"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "34. enrollments — suppression exemple",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://127.0.0.1:8093/api/enrollments/example-enrollment-{{authUserId}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "35. quizzes — suppression exemple",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://127.0.0.1:8094/api/quizzes/example-course"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "36. courses — suppression exemple",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "http://127.0.0.1:8092/api/courses/example-course"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "37. auth — déconnexion (logout)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": "http://127.0.0.1:8091/api/auth/logout"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Déconnexion confirmée\", () => pm.expect(pm.response.json().loggedOut).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "38. auth — token révoqué après logout (401)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "http://127.0.0.1:8092/api/courses"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"Statut 401 après déconnexion\", () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

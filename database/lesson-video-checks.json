@@ -1,0 +1,332 @@
+{
+  "1-5": {
+    "available": true,
+    "title": "Ten Steps to Mastering the Fetch API",
+    "author": "Steve Griffith - Prof3ssorSt3v3",
+    "embed_offered": true
+  },
+  "1-3": {
+    "available": true,
+    "title": "DOM Events - Beau teaches JavaScript",
+    "author": "freeCodeCamp.org",
+    "embed_offered": true
+  },
+  "1-1": {
+    "available": true,
+    "title": "Semantic HTML Tags | HTML5 Semantic Elements Tutorial",
+    "author": "Dave Gray",
+    "embed_offered": true
+  },
+  "1-4": {
+    "available": true,
+    "title": "Full React Tutorial #8 - Using State (useState hook)",
+    "author": "Net Ninja",
+    "embed_offered": true
+  },
+  "1-2": {
+    "available": true,
+    "title": "Learn CSS Flexbox in 2 Hours – Tutorial for Beginners",
+    "author": "freeCodeCamp.org",
+    "embed_offered": true
+  },
+  "2-5": {
+    "available": true,
+    "title": "Usability Testing Tips & Tools: Powerful UX Research Method",
+    "author": "ProjectUX",
+    "embed_offered": true
+  },
+  "2-1": {
+    "available": true,
+    "title": "UX Research - Get Started With Qualitative User Research (2023)",
+    "author": "CareerFoundry",
+    "embed_offered": true
+  },
+  "2-4": {
+    "available": true,
+    "title": "Figma for Edu: Prototyping deep dive in Figma Design",
+    "author": "Figma",
+    "embed_offered": true
+  },
+  "2-3": {
+    "available": true,
+    "title": "How to Design a Website – A UX Wireframe Tutorial",
+    "author": "freeCodeCamp.org",
+    "embed_offered": true
+  },
+  "2-2": {
+    "available": true,
+    "title": "[Recetas de Diseño] ¿Cómo realizar un Cardsorting?",
+    "author": "Diseño Duoc UC",
+    "embed_offered": true
+  },
+  "3-1": {
+    "available": true,
+    "title": "Machine Learning Basics: Supervised v Unsupervised",
+    "author": "IBM Technology",
+    "embed_offered": true
+  },
+  "3-3": {
+    "available": true,
+    "title": "Tokenization in NLP: Basics to Advanced Techniques | Natural Language Processing | Community Webinar",
+    "author": "Data Science Dojo",
+    "embed_offered": true
+  },
+  "3-4": {
+    "available": true,
+    "title": "Precision, Recall, Confusion Matrix | Model Evaluation in ML",
+    "author": "ByteMonk",
+    "embed_offered": true
+  },
+  "3-2": {
+    "available": true,
+    "title": "How Deep Neural Networks Work - Full Course for Beginners",
+    "author": "freeCodeCamp.org",
+    "embed_offered": true
+  },
+  "3-5": {
+    "available": true,
+    "title": "Overfitting Explained: Why Your Model Isn't Generalizing",
+    "author": "Sebastian Buzdugan",
+    "embed_offered": true
+  },
+  "4-1": {
+    "available": true,
+    "title": "Python Variables - Python Tutorial for Beginners with Examples | Mosh",
+    "author": "Programming with Mosh",
+    "embed_offered": true
+  },
+  "4-5": {
+    "available": true,
+    "title": "Python Tutorial: File Objects - Reading and Writing to Files",
+    "author": "Corey Schafer",
+    "embed_offered": true
+  },
+  "4-4": {
+    "available": true,
+    "title": "Collections | Python for Beginners [25 of 44]",
+    "author": "Microsoft Developer",
+    "embed_offered": true
+  },
+  "4-2": {
+    "available": true,
+    "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
+    "author": "Corey Schafer",
+    "embed_offered": true
+  },
+  "4-3": {
+    "available": true,
+    "title": "Python Functions for Beginners | Python tutorial",
+    "author": "Dave Gray",
+    "embed_offered": true
+  },
+  "5-3": {
+    "available": true,
+    "title": "Matplotlib Mega-Tutorial - Data visualization in Python",
+    "author": "Project Data Science",
+    "embed_offered": true
+  },
+  "5-5": {
+    "available": true,
+    "title": "Exploratory Data Analysis in Python for Beginners",
+    "author": "DataCamp",
+    "embed_offered": true
+  },
+  "5-4": {
+    "available": true,
+    "title": "Linear Regression in Machine Learning | Linear Regression Tutorial [With Project] | Intellipaat",
+    "author": "Intellipaat",
+    "embed_offered": true
+  },
+  "5-2": {
+    "available": true,
+    "title": "Data Cleaning in Pandas | Python Pandas Tutorials",
+    "author": "Alex The Analyst",
+    "embed_offered": true
+  },
+  "5-1": {
+    "available": true,
+    "title": "Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!",
+    "author": "StatQuest with Josh Starmer",
+    "embed_offered": true
+  },
+  "6-4": {
+    "available": true,
+    "title": "Kubernetes Course - Full Beginners Tutorial (Containerize Your Apps!)",
+    "author": "freeCodeCamp.org",
+    "embed_offered": true
+  },
+  "6-2": {
+    "available": true,
+    "title": "Virtual Machines explained in 15 Mins",
+    "author": "TechWorld with Nana",
+    "embed_offered": true
+  },
+  "6-5": {
+    "available": true,
+    "title": "Serverless Computing For Beginners | What is Serverless Computing | Cloud Computing | Great Learning",
+    "author": "Great Learning",
+    "embed_offered": true
+  },
+  "6-3": {
+    "available": true,
+    "title": "Docker Tutorial for Beginners - What is Docker? Introduction to Containers",
+    "author": "Kunal Kushwaha",
+    "embed_offered": true
+  },
+  "6-1": {
+    "available": true,
+    "title": "Introduction to Cloud Computing - the Basics SaaS, PaaS, IaaS and more",
+    "author": "Learning and Technology with Frank",
+    "embed_offered": true
+  },
+  "8-5": {
+    "available": true,
+    "title": "Keeping it local: Managing a Flutter app's data",
+    "author": "Flutter",
+    "embed_offered": true
+  },
+  "8-2": {
+    "available": true,
+    "title": "Mobile design & layout (Lesson 1.2)",
+    "author": "Bubble",
+    "embed_offered": true
+  },
+  "8-1": {
+    "available": true,
+    "title": "Android App Development Tutorial for Beginners - Your First App",
+    "author": "freeCodeCamp.org",
+    "embed_offered": true
+  },
+  "8-3": {
+    "available": true,
+    "title": "WWDC22: Explore navigation design for iOS | Apple",
+    "author": "Apple Developer",
+    "embed_offered": true
+  },
+  "8-4": {
+    "available": true,
+    "title": "Managing State in React Native w/ Context & Hooks",
+    "author": "The Flutter Factory",
+    "embed_offered": true
+  },
+  "9-4": {
+    "available": true,
+    "title": "Digital Marketing Analytics Full Course 2026 | Measure & Optimize Campaigns | Simplilearn",
+    "author": "Simplilearn",
+    "embed_offered": true
+  },
+  "9-2": {
+    "available": true,
+    "title": "How to Create a Content Marketing Strategy",
+    "author": "HubSpot Marketing",
+    "embed_offered": true
+  },
+  "9-5": {
+    "available": true,
+    "title": "Measurement vs. Attribution in Digital Marketing (EXPLAINED)",
+    "author": "Zaryn @ Market & Hustle",
+    "embed_offered": true
+  },
+  "9-3": {
+    "available": true,
+    "title": "SEO For Beginners: A Basic Search Engine Optimization Tutorial for Higher Google Rankings",
+    "author": "Ahrefs",
+    "embed_offered": true
+  },
+  "9-1": {
+    "available": true,
+    "title": "Segmentation, Targeting and Positioning | Marketing | Tashfeen F. Saeed",
+    "author": "10 Minute School",
+    "embed_offered": true
+  },
+  "10-3": {
+    "available": true,
+    "title": "Shutter Speed & Movement made EASY - Photography Course 6/10",
+    "author": "Chris Bray Photography",
+    "embed_offered": true
+  },
+  "10-4": {
+    "available": true,
+    "title": "Photography Composition :: Rule of Thirds",
+    "author": "The Art of Photography",
+    "embed_offered": true
+  },
+  "10-1": {
+    "available": true,
+    "title": "Photography Basics (Part 1): The Exposure Triangle Explained 📸",
+    "author": "Forest Chaput de Saintonge",
+    "embed_offered": true
+  },
+  "10-5": {
+    "available": true,
+    "title": "How To Analyze Light In Photos: Portrait Photography!",
+    "author": "PHLEARN",
+    "embed_offered": true
+  },
+  "10-2": {
+    "available": true,
+    "title": "Aperture & Depth of Field made EASY - Photography Course 5/10",
+    "author": "Chris Bray Photography",
+    "embed_offered": true
+  },
+  "11-1": {
+    "available": true,
+    "title": "Strategyzer's Value Proposition Canvas Explained",
+    "author": "Strategyzer",
+    "embed_offered": true
+  },
+  "11-5": {
+    "available": true,
+    "title": "The Lean Approach: Minimum Viable Products",
+    "author": "Kauffman FoundersSchool",
+    "embed_offered": true
+  },
+  "11-2": {
+    "available": true,
+    "title": "Customer Discovery Basics",
+    "author": "Center for Entrepreneurship",
+    "embed_offered": true
+  },
+  "11-3": {
+    "available": true,
+    "title": "Business Model Canvas Revenue Streams and Pricing",
+    "author": "StartupSOS",
+    "embed_offered": true
+  },
+  "11-4": {
+    "available": true,
+    "title": "Start-Up Financials: Cash Flow Forecast",
+    "author": "City of Toronto Business",
+    "embed_offered": true
+  },
+  "12-1": {
+    "available": true,
+    "title": "Learn Story Structure: Creative Writing Lessons by the Write Channel",
+    "author": "The Write Channel with Nicola Monaghan",
+    "embed_offered": true
+  },
+  "12-2": {
+    "available": true,
+    "title": "Character Writing 101: Building a Character From Scratch! | Narrative Academy",
+    "author": "TheStarfishface",
+    "embed_offered": true
+  },
+  "12-3": {
+    "available": true,
+    "title": "How to Write GREAT Dialogue",
+    "author": "Abbie Emmons",
+    "embed_offered": true
+  },
+  "12-4": {
+    "available": true,
+    "title": "First person vs. Second person vs. Third person - Rebekah Bergman",
+    "author": "TED-Ed",
+    "embed_offered": true
+  },
+  "12-5": {
+    "available": true,
+    "title": "How to turn your messy first draft into something actually worth reading",
+    "author": "Abbie Emmons",
+    "embed_offered": true
+  }
+}

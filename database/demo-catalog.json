@@ -1,0 +1,950 @@
+[
+  {
+    "id": "1",
+    "title": "Complete Web Development",
+    "instructor": "Alex Morgan",
+    "category": "Development",
+    "level": "Beginner",
+    "hours": 24,
+    "rating": 4.9,
+    "image": "/__l5e/assets-v1/6991581f-289b-4d8d-8152-e42286e7b8d4/learnova-course-0.webp",
+    "color": "lavender",
+    "description": "Build beautiful, accessible websites from your very first line of code. Learn HTML, CSS, JavaScript and React with practical projects.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Complete Web Development. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Complete Web Development, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "UI/UX Design Fundamentals",
+    "instructor": "Sarah Chen",
+    "category": "Design",
+    "level": "Beginner",
+    "hours": 18,
+    "rating": 4.9,
+    "image": "/__l5e/assets-v1/4cac79bc-f074-4dfc-9ecb-734bfaae3617/learnova-course-1.webp",
+    "color": "peach",
+    "description": "Turn thoughtful ideas into intuitive digital experiences. Discover user research, visual design, wireframing and prototyping.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to UI/UX Design Fundamentals. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In UI/UX Design Fundamentals, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Introduction to Artificial Intelligence",
+    "instructor": "Daniel Brooks",
+    "category": "Data & AI",
+    "level": "Beginner",
+    "hours": 16,
+    "rating": 4.8,
+    "image": "/__l5e/assets-v1/29531e9f-48ab-44aa-bcb8-4a52a1c5acdf/learnova-course-2.webp",
+    "color": "mint",
+    "description": "Make sense of artificial intelligence and explore the tools shaping our future through approachable, hands-on examples.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Introduction to Artificial Intelligence. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Introduction to Artificial Intelligence, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Python Programming",
+    "instructor": "Emily Parker",
+    "category": "Development",
+    "level": "Beginner",
+    "hours": 20,
+    "rating": 4.9,
+    "image": "/__l5e/assets-v1/799a9803-4490-4ea0-8833-7e9bb8a2deaa/learnova-course-3.webp",
+    "color": "yellow",
+    "description": "Learn a powerful, friendly programming language and solve real problems with clear, expressive code.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Python Programming. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Python Programming, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Data Science Essentials",
+    "instructor": "Daniel Brooks",
+    "category": "Data & AI",
+    "level": "Intermediate",
+    "hours": 28,
+    "rating": 4.8,
+    "image": "/__l5e/assets-v1/4bf46ca9-3ccd-45e6-9931-cdd5e4bb03f3/learnova-course-4.webp",
+    "color": "blue",
+    "description": "Turn raw data into meaningful stories using analysis, visualization and evidence-led thinking.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Data Science Essentials. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Data Science Essentials, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Cloud Computing",
+    "instructor": "James Wilson",
+    "category": "Development",
+    "level": "Intermediate",
+    "hours": 22,
+    "rating": 4.7,
+    "image": "/__l5e/assets-v1/1a24d853-8ee5-404f-9001-8b05ef212ff0/learnova-course-5.webp",
+    "color": "lavender",
+    "description": "Understand scalable infrastructure, cloud architecture and the fundamentals of deploying reliable services.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Cloud Computing. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Cloud Computing, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Cybersecurity Basics",
+    "instructor": "Emily Parker",
+    "category": "Development",
+    "level": "Beginner",
+    "hours": 14,
+    "rating": 4.8,
+    "image": "/__l5e/assets-v1/88b05776-a423-49fa-8051-7fcf590a0dc7/learnova-course-6.webp",
+    "color": "peach",
+    "description": "Protect digital systems with practical security habits, threat awareness and an introduction to defensive techniques.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Cybersecurity Basics. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Cybersecurity Basics, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "title": "Mobile App Development",
+    "instructor": "Alex Morgan",
+    "category": "Development",
+    "level": "Intermediate",
+    "hours": 30,
+    "rating": 4.9,
+    "image": "/__l5e/assets-v1/277157d8-09ec-44be-a0f8-824aaa54d7fe/learnova-course-7.webp",
+    "color": "blue",
+    "description": "Create delightful mobile experiences, from your first screen to navigation, state and application architecture.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Mobile App Development. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Mobile App Development, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "title": "Digital Marketing Strategy",
+    "instructor": "Olivia Bennett",
+    "category": "Business",
+    "level": "Beginner",
+    "hours": 12,
+    "rating": 4.7,
+    "image": "/__l5e/assets-v1/0b29225f-ea65-4095-8537-4b5b40c37f05/learnova-course-8.webp",
+    "color": "mint",
+    "description": "Connect with the right audience through purposeful content, thoughtful campaigns and meaningful measurement.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Digital Marketing Strategy. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Digital Marketing Strategy, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Photography: Light & Story",
+    "instructor": "Sarah Chen",
+    "category": "Photography",
+    "level": "Beginner",
+    "hours": 10,
+    "rating": 4.9,
+    "image": "/__l5e/assets-v1/2170b34f-78b5-4436-97ff-e635dc886ef8/learnova-course-9.webp",
+    "color": "peach",
+    "description": "Find your creative eye and capture compelling stories through composition, lighting and perspective.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Photography: Light & Story. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Photography: Light & Story, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Entrepreneurship Essentials",
+    "instructor": "James Wilson",
+    "category": "Business",
+    "level": "Intermediate",
+    "hours": 15,
+    "rating": 4.8,
+    "image": "/__l5e/assets-v1/5582a662-228f-42aa-8644-77bc61fa4162/learnova-course-10.webp",
+    "color": "yellow",
+    "description": "Take an idea from a spark to a sustainable business with customer discovery, experimentation and a clear strategy.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Entrepreneurship Essentials. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Entrepreneurship Essentials, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Creative Writing Workshop",
+    "instructor": "Olivia Bennett",
+    "category": "Design",
+    "level": "Beginner",
+    "hours": 8,
+    "rating": 4.8,
+    "image": "/__l5e/assets-v1/288bae9c-c3ed-4298-86f0-3438b58a929a/learnova-course-11.webp",
+    "color": "lavender",
+    "description": "Develop your writing voice with inspiring exercises in observation, character, structure and storytelling.",
+    "lessons": [
+      {
+        "id": "1",
+        "title": "Welcome to your next chapter",
+        "minutes": 8,
+        "content": "Welcome to Creative Writing Workshop. This course is designed to help you build confidence by learning a little, practicing a little, and reflecting on your progress.\n\nStart by writing down one specific skill you want to develop. A clear goal makes it easier to notice your progress and choose what to practice.\n\nYour first exercise: describe your goal in one sentence, then list three small steps that could move you closer to it. Keep these notes nearby as you work through the course."
+      },
+      {
+        "id": "2",
+        "title": "Understanding the fundamentals",
+        "minutes": 18,
+        "content": "Every great result begins with a strong foundation. In Creative Writing Workshop, focus on understanding the why behind a technique before memorizing the steps.\n\nBreak a complex problem into smaller pieces. Identify what you know, what you need to learn, and how you can test your assumptions. This method turns an intimidating task into a series of manageable experiments.\n\nPractice: choose an example related to this subject. Explain it in your own words, identify its key parts, and imagine how changing one part affects the result."
+      },
+      {
+        "id": "3",
+        "title": "From theory to practice",
+        "minutes": 24,
+        "content": "Now it is time to make something of your own. Choose a small project that you can finish in one focused session. Keep the scope narrow and aim for understanding rather than perfection.\n\nCreate a first attempt, compare it with your goal, and improve one thing. This cycle of practice and reflection is how real skills develop.\n\nPractice: spend 15 minutes working on your project. Write down one thing that worked, one thing that surprised you, and one question you want to investigate next."
+      },
+      {
+        "id": "4",
+        "title": "Your guided project",
+        "minutes": 32,
+        "content": "Bring the ideas together in a guided project. Define your audience, the problem you are solving, and what success would look like.\n\nWork through each step deliberately. When you get stuck, return to the fundamentals and test the smallest possible change. Keep a short record of your decisions so that you can explain your process.\n\nProject checklist: a clear goal, a working example, an explanation of your decisions, and one improvement you would make with more time."
+      },
+      {
+        "id": "5",
+        "title": "Reflect, refine & keep growing",
+        "minutes": 12,
+        "content": "You have reached the final lesson. Take a moment to compare where you started with what you can do now. Small steps add up to meaningful growth.\n\nReview your project and explain the core concepts to an imaginary beginner. If something is difficult to explain, revisit that section and practice again.\n\nNext steps: complete the knowledge check, celebrate your achievement, and choose a new project that stretches your skills. Learning is a journey, not a finish line."
+      }
+    ],
+    "questions": [
+      {
+        "id": "1",
+        "prompt": "What is the best way to begin a new learning project?",
+        "options": [
+          "Define a clear, achievable goal",
+          "Skip the fundamentals",
+          "Try to master everything at once",
+          "Avoid making any mistakes"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "2",
+        "prompt": "How should you approach a complex problem?",
+        "options": [
+          "Guess without testing",
+          "Break it into smaller, manageable parts",
+          "Ignore the parts you do not understand",
+          "Wait for someone else to solve it"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "3",
+        "prompt": "What helps you turn theory into a lasting skill?",
+        "options": [
+          "Only reading about it",
+          "Memorizing without understanding",
+          "Deliberate practice and reflection",
+          "Never changing your first attempt"
+        ],
+        "correct": 2
+      }
+    ]
+  }
+]

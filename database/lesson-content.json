@@ -1,0 +1,2642 @@
+{
+  "1-1": {
+    "title": "Structure sémantique HTML",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Savoir lire une page web simple.",
+      "objective": "Identifier les régions d’une page et choisir les éléments adaptés.",
+      "introduction": "HTML décrit la structure du document. Un titre h1 annonce le sujet principal, puis les niveaux suivants organisent les sections. Les éléments main, nav et footer donnent un rôle aux régions. Un bouton déclenche une action alors qu’un lien mène vers une ressource. Les technologies d’assistance peuvent exploiter ces rôles pour parcourir la page.",
+      "theory": "Un navigateur construit un arbre à partir des balises. Cet arbre n’est pas une reproduction de la mise en page. Deux sections peuvent avoir le même style tout en jouant des rôles différents. Une hiérarchie de titres cohérente permet de parcourir un long document sans le lire linéairement.",
+      "example": "Une bibliothèque place son catalogue dans main et ses liens de rubrique dans nav. Une fiche autonome peut utiliser article avec un h2.",
+      "code": "<nav aria-label=\"Catalogue\"><a href=\"/courses\">Catalogue</a></nav>\n<main><article><h1>Bibliothèque</h1><p>Les nouveautés</p></article></main>",
+      "diagram": "document → body → header / main / footer",
+      "practice": "Dessinez la structure HTML d’une page de bibliothèque avec navigation, contenu principal et pied de page.",
+      "solution": "Utilisez header, nav, main contenant des article, puis footer. Vérifiez que les titres décrivent chaque fiche.",
+      "challenge": "Transformez une page composée uniquement de div en fiche éditoriale structurée.",
+      "challengeSolution": "Identifiez une région principale, une navigation et un article, puis vérifiez l’ordre des titres.",
+      "questions": [
+        {
+          "prompt": "Quel élément désigne le contenu principal ?",
+          "options": [
+            "aside",
+            "footer",
+            "main"
+          ],
+          "correct": 2,
+          "explanation": "main identifie la région centrale du document."
+        },
+        {
+          "prompt": "Quel élément convient à une action immédiate ?",
+          "options": [
+            "h2",
+            "button",
+            "a sans destination"
+          ],
+          "correct": 1,
+          "explanation": "Un bouton expose une action activable."
+        }
+      ],
+      "pitfall": "Évitez de choisir un titre uniquement pour sa taille visuelle.",
+      "summary": "La structure porte le sens, les styles règlent la présentation.",
+      "video": {
+        "id": "kX3TfdUqpuU",
+        "title": "Semantic HTML Tags | HTML5 Semantic Elements Tutorial",
+        "author": "Dave Gray",
+        "url": "https://www.youtube.com/watch?v=kX3TfdUqpuU"
+      }
+    }
+  },
+  "1-2": {
+    "title": "Mise en page CSS adaptative",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les éléments HTML et les sélecteurs CSS.",
+      "objective": "Construire une disposition flexible et l’adapter à la largeur disponible.",
+      "introduction": "Le modèle de boîte additionne contenu, padding et bordure. Flexbox distribue les enfants sur un axe, alors que Grid organise lignes et colonnes. Une grille avec repeat et minmax peut adapter le nombre de colonnes. Les requêtes de média ajustent les règles à la taille de la fenêtre.",
+      "theory": "La taille minimale d’une carte dépend de son texte et de ses actions. Une grille auto-fit répartit l’espace restant entre les colonnes. Avec un conteneur étroit, une taille minimale trop grande peut encore déborder. Utilisez une borne adaptée et vérifiez les dimensions réelles.",
+      "example": "Une liste de cartes utilise grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)). Les cartes occupent la largeur disponible sans imposer trois colonnes au téléphone.",
+      "code": ".catalogue { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; }",
+      "diagram": "conteneur → grille → colonnes → cartes",
+      "practice": "Comparez cette grille à une barre de navigation en flex et réduisez la fenêtre.",
+      "solution": "La grille réorganise les cartes sur plusieurs lignes. La navigation peut passer en colonne à un seuil choisi selon son contenu.",
+      "challenge": "Créez une grille de six cartes qui passe de trois à une colonne.",
+      "challengeSolution": "Réduisez progressivement la fenêtre et vérifiez que chaque carte reste lisible.",
+      "questions": [
+        {
+          "prompt": "Que contrôle justify-content en flex ?",
+          "options": [
+            "Le nombre de titres",
+            "La distribution sur l’axe principal",
+            "La couleur du texte"
+          ],
+          "correct": 1,
+          "explanation": "L’axe principal dépend de flex-direction."
+        },
+        {
+          "prompt": "Quel outil organise deux axes ?",
+          "options": [
+            "Grid",
+            "Une marge fixe",
+            "Un sélecteur de classe"
+          ],
+          "correct": 0,
+          "explanation": "Grid définit lignes et colonnes."
+        }
+      ],
+      "pitfall": "Une largeur fixe trop grande provoque un défilement horizontal.",
+      "summary": "Associez tailles flexibles et seuils adaptés au contenu.",
+      "video": {
+        "id": "nbsz6muQRT4",
+        "title": "Learn CSS Flexbox in 2 Hours – Tutorial for Beginners",
+        "author": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=nbsz6muQRT4"
+      }
+    }
+  },
+  "1-3": {
+    "title": "Événements du DOM",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les variables et fonctions JavaScript.",
+      "objective": "Relier une interaction à une fonction et comprendre la propagation.",
+      "introduction": "Le navigateur représente le document comme un arbre de nœuds. addEventListener associe une fonction à un événement. L’objet événement indique notamment la cible. Lors de la propagation, un événement peut être traité par un ancêtre, ce qui permet de déléguer la gestion à une liste.",
+      "theory": "La phase de propagation permet à un ancêtre de recevoir un événement déclenché sur un enfant. Une délégation sur une liste fonctionne aussi pour des éléments ajoutés ensuite. Vérifiez la cible pertinente avant de modifier le modèle de données. Le DOM reflète ensuite ce modèle.",
+      "example": "Une liste de tâches écoute les clics sur son conteneur et identifie la tâche visée. Une fonction met à jour son libellé puis l’affichage.",
+      "code": "const button = document.querySelector('#count');\nlet count = 0;\nbutton.addEventListener('click', () => { count += 1; button.textContent = String(count); });",
+      "diagram": "clic sur élément → liste → écouteur → mise à jour",
+      "practice": "Créez un bouton compteur qui augmente une valeur à chaque clic. Ajoutez un bouton de remise à zéro.",
+      "solution": "La valeur est conservée dans une variable et textContent affiche sa représentation après chaque action.",
+      "challenge": "Ajoutez dynamiquement une tâche à une liste puis testez son bouton de validation.",
+      "challengeSolution": "Un écouteur délégué doit identifier la tâche ajoutée et modifier uniquement son état.",
+      "questions": [
+        {
+          "prompt": "Quand une fonction de clic est-elle appelée ?",
+          "options": [
+            "Lors de l’événement",
+            "À chaque lecture du fichier",
+            "Seulement à la fermeture"
+          ],
+          "correct": 0,
+          "explanation": "Le navigateur appelle l’écouteur quand le clic survient."
+        },
+        {
+          "prompt": "Quel objet décrit la cible ?",
+          "options": [
+            "window.title",
+            "document.style",
+            "event.target"
+          ],
+          "correct": 2,
+          "explanation": "target référence le nœud à l’origine de l’événement."
+        }
+      ],
+      "pitfall": "Passer le résultat de la fonction au lieu de la fonction déclenche trop tôt l’action.",
+      "summary": "Les événements relient les actions aux mises à jour du document.",
+      "video": {
+        "id": "0fy9TCcX8Uc",
+        "title": "DOM Events - Beau teaches JavaScript",
+        "author": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=0fy9TCcX8Uc"
+      }
+    }
+  },
+  "1-4": {
+    "title": "Composants et état React",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître JavaScript et les éléments HTML.",
+      "objective": "Décomposer une interface en composants et mettre à jour un état.",
+      "introduction": "Un composant React est une fonction qui décrit une portion d’interface à partir de ses propriétés. useState conserve une valeur entre rendus et fournit un setter. Une mise à jour dépendant de la valeur précédente utilise une fonction de transition. Les propriétés descendent du parent vers les enfants.",
+      "theory": "Un rendu décrit l’interface pour un instant donné. Les mises à jour peuvent être regroupées par React. Lorsque la nouvelle valeur dépend de l’ancienne, une fonction de transition évite de dépendre d’une valeur capturée lors d’un rendu précédent. Décomposez les composants selon leurs responsabilités.",
+      "example": "Un compteur reçoit un libellé en propriété et utilise setCount(n => n + 1) au clic. Le nouveau rendu affiche le total.",
+      "code": "function Counter({ label }) {\n  const [count, setCount] = useState(0);\n  return <button onClick={() => setCount(n => n + 1)}>{label} {count}</button>;\n}",
+      "diagram": "propriétés → composant + état → rendu",
+      "practice": "Dessinez un composant compteur et un parent qui fournit son libellé. Testez deux clics successifs.",
+      "solution": "Le parent fournit label. Le composant conserve count et applique deux transitions, obtenant 2 depuis zéro.",
+      "challenge": "Concevez une liste de favoris dont le compteur est affiché dans un autre composant.",
+      "challengeSolution": "Conservez les identifiants dans un parent commun et transmettez les valeurs et actions nécessaires.",
+      "questions": [
+        {
+          "prompt": "Que renvoie useState ?",
+          "options": [
+            "Un élément DOM et un titre",
+            "Une promesse et une réponse",
+            "Une valeur et un setter"
+          ],
+          "correct": 2,
+          "explanation": "Le setter demande une mise à jour du rendu."
+        },
+        {
+          "prompt": "Comment transmettre un libellé ?",
+          "options": [
+            "En lisant le disque",
+            "Par une propriété",
+            "En modifiant une variable globale"
+          ],
+          "correct": 1,
+          "explanation": "Les propriétés constituent l’entrée du composant."
+        }
+      ],
+      "pitfall": "Modifier directement un objet d’état peut empêcher le rendu attendu.",
+      "summary": "Séparez données reçues, état local et rendu.",
+      "video": {
+        "id": "4pO-HcG2igk",
+        "title": "Full React Tutorial #8 - Using State (useState hook)",
+        "author": "Net Ninja",
+        "url": "https://www.youtube.com/watch?v=4pO-HcG2igk"
+      }
+    }
+  },
+  "1-5": {
+    "title": "Échange de données avec une API REST",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les promesses JavaScript.",
+      "objective": "Lire une réponse HTTP et afficher les états de chargement et d’erreur.",
+      "introduction": "Une ressource REST est identifiée par une URL. GET demande sa représentation. fetch renvoie une promesse résolue avec une réponse HTTP, dont le corps JSON se lit avec json(). Une réponse HTTP en erreur ne rejette pas automatiquement la promesse. Il faut examiner response.ok.",
+      "theory": "Une requête peut échouer pendant le transport ou retourner un statut d’erreur. Ces situations demandent des messages distincts. Une interface doit aussi empêcher une ancienne réponse de remplacer un résultat plus récent lorsque plusieurs demandes se croisent. Séparez le chargement de l’affichage.",
+      "example": "Une page demande /api/courses, affiche un indicateur pendant la requête puis une liste. Si la réponse est 404, elle affiche un message adapté.",
+      "code": "async function loadCourses() {\n  const response = await fetch('/api/courses');\n  if (!response.ok) throw new Error('Chargement impossible');\n  return await response.json();\n}",
+      "diagram": "requête → statut → décodage → affichage",
+      "practice": "Écrivez le déroulement d’une fonction async qui lit une liste et gère une réponse 503.",
+      "solution": "Attendez fetch, vérifiez ok, attendez json puis affichez la liste. En cas d’échec, affichez un message et terminez le chargement.",
+      "challenge": "Décrivez l’affichage d’une liste vide, d’une erreur et d’une réponse réussie.",
+      "challengeSolution": "Montrez un état vide pour une liste vide, une erreur pour un statut en échec et les éléments pour une réponse valide.",
+      "questions": [
+        {
+          "prompt": "Que signifie généralement HTTP 404 ?",
+          "options": [
+            "Redirection permanente",
+            "Ressource introuvable",
+            "Succès complet"
+          ],
+          "correct": 1,
+          "explanation": "Le serveur ne trouve pas la ressource demandée."
+        },
+        {
+          "prompt": "Que faut-il lire pour connaître le succès HTTP ?",
+          "options": [
+            "response.ok",
+            "response.json().length",
+            "La durée du rendu"
+          ],
+          "correct": 0,
+          "explanation": "Le statut HTTP doit être contrôlé avant l’utilisation des données."
+        }
+      ],
+      "pitfall": "Oublier response.ok peut conduire à traiter une erreur comme une liste.",
+      "summary": "Distinguez transport, statut HTTP et décodage JSON.",
+      "video": {
+        "id": "2sQ9xiEAXNo",
+        "title": "Ten Steps to Mastering the Fetch API",
+        "author": "Steve Griffith - Prof3ssorSt3v3",
+        "url": "https://www.youtube.com/watch?v=2sQ9xiEAXNo"
+      }
+    }
+  },
+  "2-1": {
+    "title": "Entretiens de recherche UX",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le public d’un produit.",
+      "objective": "Préparer un entretien et distinguer observation et interprétation.",
+      "introduction": "La recherche utilisateur étudie les besoins et comportements dans leur contexte. Un entretien semi-directif suit un guide tout en laissant place aux relances. Les questions ouvertes demandent des expériences passées. Une observation décrit ce qui a été dit ou fait, tandis qu’une interprétation propose une explication à vérifier.",
+      "theory": "Préparez un guide organisé du contexte aux tâches concrètes. Demandez des exemples récents avant de proposer une solution. Lors de la synthèse, regroupez les observations par thème et conservez leur contexte. Une hypothèse de conception peut alors être formulée et vérifiée dans une nouvelle étude.",
+      "example": "Pour une application de transport, demandez au participant de raconter son dernier trajet. Relevez les moments où il hésite entre deux horaires.",
+      "code": "",
+      "diagram": "question → récit → observation → hypothèse",
+      "practice": "Préparez quatre questions sur l’inscription à une bibliothèque et une relance neutre.",
+      "solution": "Demandez comment la personne s’est inscrite la dernière fois, quelles étapes elle a suivies et ce qui lui a pris du temps. Relancez avec « Que s’est-il passé ensuite ? ».",
+      "challenge": "Analysez trois récits de réservation présentant des hésitations différentes.",
+      "challengeSolution": "Séparez les faits des interprétations et proposez une hypothèse vérifiable pour chaque difficulté.",
+      "questions": [
+        {
+          "prompt": "Quelle question limite les réponses suggérées ?",
+          "options": [
+            "Vous avez trouvé cela facile, vrai ?",
+            "Vous préférez forcément ce bouton ?",
+            "Racontez votre dernière inscription"
+          ],
+          "correct": 2,
+          "explanation": "Le récit d’une expérience laisse la réponse ouverte."
+        },
+        {
+          "prompt": "Une seule observation prouve-t-elle un besoin universel ?",
+          "options": [
+            "Oui si elle est longue",
+            "Non, il faut chercher d’autres indices",
+            "Oui, toujours"
+          ],
+          "correct": 1,
+          "explanation": "Comparez plusieurs participants et contextes."
+        }
+      ],
+      "pitfall": "Évitez de confondre vos hypothèses avec les paroles recueillies.",
+      "summary": "Un bon entretien produit des observations contextualisées.",
+      "video": {
+        "id": "bAARmsv1tms",
+        "title": "UX Research - Get Started With Qualitative User Research (2023)",
+        "author": "CareerFoundry",
+        "url": "https://www.youtube.com/watch?v=bAARmsv1tms"
+      }
+    }
+  },
+  "2-2": {
+    "title": "Organisation de l’information",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les bases de la navigation d’un site.",
+      "objective": "Construire une arborescence à partir des catégories des utilisateurs.",
+      "introduction": "L’architecture de l’information organise les contenus pour les rendre trouvables. Le tri de cartes demande à des participants de regrouper des éléments. Dans un tri ouvert ils nomment les groupes, dans un tri fermé ils utilisent des catégories proposées. Une arborescence synthétise les regroupements et leur hiérarchie.",
+      "theory": "Un tri de cartes donne des indications sur les regroupements compris par les participants. Les intitulés peuvent varier même quand les groupes se ressemblent. Comparez les regroupements récurrents et les éléments ambigus. Un test de recherche vérifie ensuite si la hiérarchie aide à trouver les ressources.",
+      "example": "Un catalogue contient livres, revues et ressources audio. Les participants peuvent regrouper par format ou par thème selon leur tâche.",
+      "code": "",
+      "diagram": "cartes → regroupements → catégories → test de recherche",
+      "practice": "Triez douze ressources de bibliothèque et comparez une organisation par thème à une organisation par format.",
+      "solution": "Choisissez la structure qui aide le mieux la tâche étudiée et testez la recherche d’un document précis.",
+      "challenge": "Proposez deux emplacements possibles pour un cours de photographie et expliquez comment les départager.",
+      "challengeSolution": "Observez où les participants le cherchent puis testez les deux structures avec la même tâche.",
+      "questions": [
+        {
+          "prompt": "Que produit un tri ouvert ?",
+          "options": [
+            "Un prototype animé",
+            "Des groupes nommés par les participants",
+            "Des catégories imposées"
+          ],
+          "correct": 1,
+          "explanation": "Les participants construisent et nomment les groupes."
+        },
+        {
+          "prompt": "Comment vérifier une arborescence ?",
+          "options": [
+            "Faire retrouver des contenus",
+            "Compter seulement les couleurs",
+            "Ajouter des catégories au hasard"
+          ],
+          "correct": 0,
+          "explanation": "Des tâches de recherche révèlent les difficultés de classement."
+        }
+      ],
+      "pitfall": "Évitez de multiplier les catégories qui se recouvrent.",
+      "summary": "La structure doit correspondre aux attentes observées.",
+      "video": {
+        "id": "NSTTBGqHUZg",
+        "title": "[Recetas de Diseño] ¿Cómo realizar un Cardsorting?",
+        "author": "Diseño Duoc UC",
+        "url": "https://www.youtube.com/watch?v=NSTTBGqHUZg"
+      }
+    }
+  },
+  "2-3": {
+    "title": "Wireframes d’interface",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les parcours utilisateurs.",
+      "objective": "Représenter la hiérarchie d’un écran sans figer son esthétique.",
+      "introduction": "Un wireframe est un schéma de disposition des contenus et actions. Il montre les zones, leur ordre et les relations entre écrans. Une faible fidélité permet de modifier rapidement les hypothèses. Les annotations précisent les comportements que le dessin seul ne montre pas.",
+      "theory": "Le wireframe doit rendre visible la priorité des informations. La taille relative et la position des blocs guident la lecture. Une annotation peut décrire un état vide ou une confirmation. Travaillez d’abord sur la structure puis sur les détails visuels lorsque le parcours est compris.",
+      "example": "Pour une fiche de cours, placez titre, résumé, durée et bouton d’inscription avant les détails des leçons. Indiquez le changement d’état du bouton après inscription.",
+      "code": "",
+      "diagram": "objectif utilisateur → blocs prioritaires → états annotés",
+      "practice": "Dessinez une version mobile de la fiche puis une version ordinateur. Annotez les actions.",
+      "solution": "Conservez la même priorité de lecture et réorganisez les zones en fonction de l’espace disponible.",
+      "challenge": "Dessinez un état vide de catalogue et un état avec résultats.",
+      "challengeSolution": "Prévoyez le champ de recherche, le message d’absence et une action pour effacer le filtre.",
+      "questions": [
+        {
+          "prompt": "À quoi sert un wireframe ?",
+          "options": [
+            "À discuter la structure",
+            "À mesurer une couleur exacte",
+            "À publier le site final"
+          ],
+          "correct": 0,
+          "explanation": "Il rend la disposition et la hiérarchie visibles."
+        },
+        {
+          "prompt": "Que doit préciser une annotation ?",
+          "options": [
+            "Le nom du fichier seulement",
+            "La marque du crayon",
+            "Le comportement d’une action"
+          ],
+          "correct": 2,
+          "explanation": "Elle complète le dessin avec une interaction."
+        }
+      ],
+      "pitfall": "Ne surchargez pas le schéma de détails décoratifs.",
+      "summary": "Un wireframe rend les choix de structure discutables rapidement.",
+      "video": {
+        "id": "pN92rnO_n5U",
+        "title": "How to Design a Website – A UX Wireframe Tutorial",
+        "author": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=pN92rnO_n5U"
+      }
+    }
+  },
+  "2-4": {
+    "title": "Prototypage interactif",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Savoir produire un wireframe.",
+      "objective": "Relier des écrans et simuler un parcours pour le tester.",
+      "introduction": "Un prototype interactif relie des états d’interface par des déclencheurs. Un flux décrit la suite des décisions d’un utilisateur. La fidélité dépend de la question étudiée. Un prototype destiné à tester la navigation peut employer des blocs simples et des transitions explicites.",
+      "theory": "Un prototype peut contenir plusieurs chemins et états. Définissez la situation de départ, les actions disponibles et le résultat attendu. Les transitions visuelles doivent aider à comprendre le changement. Documentez les éléments simulés afin de ne pas les confondre avec un service opérationnel.",
+      "example": "Dans Figma, reliez le bouton S’inscrire à une confirmation puis à l’espace de cours. Ajoutez un chemin de retour vers le catalogue.",
+      "code": "",
+      "diagram": "écran initial → action → confirmation → retour",
+      "practice": "Construisez un flux de trois écrans et demandez à un pair de réaliser l’inscription.",
+      "solution": "Le test doit montrer si le pair trouve le bouton, comprend la confirmation et sait revenir. Notez les hésitations.",
+      "challenge": "Ajoutez au flux de réservation un cas où aucun créneau n’est disponible.",
+      "challengeSolution": "Affichez un état compréhensible et un retour vers le choix de date.",
+      "questions": [
+        {
+          "prompt": "Quel élément relie deux états ?",
+          "options": [
+            "Une police de caractères",
+            "Un export PDF",
+            "Une interaction déclenchée"
+          ],
+          "correct": 2,
+          "explanation": "Le déclencheur associe une action à une destination."
+        },
+        {
+          "prompt": "Quelle fidélité choisir pour tester un parcours ?",
+          "options": [
+            "Aucun écran",
+            "Celle suffisante pour la question",
+            "Toujours la plus élevée"
+          ],
+          "correct": 1,
+          "explanation": "La fidélité doit servir l’hypothèse étudiée."
+        }
+      ],
+      "pitfall": "Un prototype ne prouve pas que les données sont réellement enregistrées.",
+      "summary": "Un prototype rend un parcours testable avant sa réalisation.",
+      "video": {
+        "id": "JgjGff40eik",
+        "title": "Figma for Edu: Prototyping deep dive in Figma Design",
+        "author": "Figma",
+        "url": "https://www.youtube.com/watch?v=JgjGff40eik"
+      }
+    }
+  },
+  "2-5": {
+    "title": "Test d’utilisabilité",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les wireframes et prototypes.",
+      "objective": "Observer une tâche et prioriser les problèmes constatés.",
+      "introduction": "Un test d’utilisabilité observe des participants réalisant des tâches réalistes. Le taux de réussite décrit les tâches terminées selon un critère défini. Les hésitations et erreurs donnent des indices qualitatifs. Le modérateur évite de guider la personne et note les étapes observables.",
+      "theory": "Préparez des tâches formulées comme des objectifs réels. Définissez à l’avance le résultat observable et les limites de temps éventuelles. Après la session, classez les problèmes selon fréquence et gravité observées. Un nouveau test permet de vérifier qu’une correction aide effectivement.",
+      "example": "Pour trouver un certificat, mesurez si le participant atteint la page et peut retrouver son code. Une hésitation répétée sur le menu suggère un libellé ambigu.",
+      "code": "",
+      "diagram": "tâche → observation → problème → nouveau test",
+      "practice": "Préparez une tâche, son critère de réussite et une grille d’observation.",
+      "solution": "Décrivez le but sans nommer le bouton. Notez réussite, durée et difficultés puis proposez une amélioration vérifiable.",
+      "challenge": "Deux participants sur cinq échouent à trouver un certificat. Proposez une correction et une mesure.",
+      "challengeSolution": "Clarifiez le libellé puis répétez la tâche avec de nouveaux participants et comparez les résultats.",
+      "questions": [
+        {
+          "prompt": "Que mesure le taux de réussite ?",
+          "options": [
+            "La satisfaction garantie",
+            "La part des tâches réussies",
+            "Le nombre de couleurs"
+          ],
+          "correct": 1,
+          "explanation": "Le ratio dépend du critère défini avant le test."
+        },
+        {
+          "prompt": "Que faire face à une hésitation ?",
+          "options": [
+            "Observer et demander une explication neutre ensuite",
+            "Indiquer immédiatement le bouton",
+            "Modifier l’écran pendant la tâche"
+          ],
+          "correct": 0,
+          "explanation": "Une aide immédiate change la mesure."
+        }
+      ],
+      "pitfall": "Une préférence déclarée ne suffit pas à prouver la facilité d’usage.",
+      "summary": "Les observations de tâches orientent des corrections mesurables.",
+      "video": {
+        "id": "RyGFEmimwoM",
+        "title": "Usability Testing Tips & Tools: Powerful UX Research Method",
+        "author": "ProjectUX",
+        "url": "https://www.youtube.com/watch?v=RyGFEmimwoM"
+      }
+    }
+  },
+  "3-1": {
+    "title": "Apprentissage supervisé et non supervisé",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les tableaux de données et les moyennes.",
+      "objective": "Distinguer les deux familles et formuler une tâche prédictive.",
+      "introduction": "Un modèle supervisé apprend à partir d’exemples associés à une cible. La classification prédit une catégorie et la régression une valeur. L’apprentissage non supervisé cherche une structure sans cible fournie, par exemple des groupes. La qualité dépend des données représentatives du problème.",
+      "theory": "La préparation transforme les observations en variables exploitables. Séparez les données d’entraînement et d’évaluation avant de choisir un modèle. La comparaison à une référence simple aide à juger l’intérêt d’une prédiction. Pour des données temporelles, respectez l’ordre des dates lors de la séparation.",
+      "example": "Un musée prédit la fréquentation du lendemain à partir des visites passées. Il peut aussi regrouper des visiteurs selon leurs parcours sans étiquette préalable.",
+      "code": "",
+      "diagram": "observations → variables → entraînement → évaluation",
+      "practice": "Classez trois tâches, prévoir un prix, regrouper des chansons, reconnaître une catégorie de fleurs.",
+      "solution": "Le prix est une régression, les groupes une tâche non supervisée et les catégories une classification supervisée si les étiquettes sont disponibles.",
+      "challenge": "Définissez les variables et la cible d’une prévision de fréquentation.",
+      "challengeSolution": "Utilisez des informations disponibles avant la date prévue et évaluez sur une période ultérieure.",
+      "questions": [
+        {
+          "prompt": "Une cible numérique continue indique généralement quoi ?",
+          "options": [
+            "Un tri de fichiers",
+            "Une classification obligatoire",
+            "Une régression"
+          ],
+          "correct": 2,
+          "explanation": "La régression estime une quantité."
+        },
+        {
+          "prompt": "Que faut-il pour entraîner un classifieur supervisé ?",
+          "options": [
+            "Aucune observation",
+            "Des exemples étiquetés",
+            "Seulement des noms de fichiers"
+          ],
+          "correct": 1,
+          "explanation": "Les étiquettes donnent les réponses à apprendre."
+        }
+      ],
+      "pitfall": "Ne supposez pas que des groupes découverts correspondent à des catégories naturelles.",
+      "summary": "Le type de cible détermine la formulation de la tâche.",
+      "video": {
+        "id": "3fsy2oheRdg",
+        "title": "Machine Learning Basics: Supervised v Unsupervised",
+        "author": "IBM Technology",
+        "url": "https://www.youtube.com/watch?v=3fsy2oheRdg"
+      }
+    }
+  },
+  "3-2": {
+    "title": "Réseaux de neurones profonds",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Comprendre les fonctions et les vecteurs.",
+      "objective": "Expliquer une couche, une activation et la fonction de perte.",
+      "introduction": "Un neurone calcule une somme pondérée de ses entrées puis applique une activation. Des couches successives transforment les représentations. La propagation avant produit une prédiction. Pendant l’entraînement, la rétropropagation calcule les gradients de la perte pour ajuster les paramètres.",
+      "theory": "La fonction de perte résume les erreurs du modèle. L’optimisation ajuste les poids dans une direction qui réduit cette perte sur les exemples utilisés. Une époque correspond à un passage sur les données d’entraînement. Surveillez la validation pour repérer un apprentissage trop spécifique.",
+      "example": "Pour classer une image, les premières couches peuvent réagir à des motifs simples et les suivantes combiner ces réponses. La sortie fournit des scores de classes.",
+      "code": "",
+      "diagram": "entrée → couches → prédiction → perte → mise à jour",
+      "practice": "Calculez la sortie d’un neurone avec entrées 2 et 3, poids 1 et 2, biais −1, activation identité.",
+      "solution": "La somme vaut 2×1 + 3×2 − 1 = 7. Une activation non linéaire modifierait cette somme selon sa règle.",
+      "challenge": "Expliquez le rôle de chaque étape pour une classification d’images.",
+      "challengeSolution": "La prédiction est comparée à la classe réelle puis le gradient guide une modification des poids.",
+      "questions": [
+        {
+          "prompt": "À quoi sert une activation non linéaire ?",
+          "options": [
+            "À trier les fichiers",
+            "À permettre des transformations non linéaires",
+            "À garantir une précision parfaite"
+          ],
+          "correct": 1,
+          "explanation": "Sans elle, une chaîne de couches linéaires reste linéaire."
+        },
+        {
+          "prompt": "Que mesure une perte ?",
+          "options": [
+            "L’écart entre prédiction et cible selon une règle",
+            "Le nombre de dossiers",
+            "La vitesse du réseau internet"
+          ],
+          "correct": 0,
+          "explanation": "La perte guide l’ajustement des paramètres."
+        }
+      ],
+      "pitfall": "Une architecture plus profonde ne garantit pas une meilleure généralisation.",
+      "summary": "Les couches construisent une prédiction et la perte guide l’apprentissage.",
+      "video": {
+        "id": "dPWYUELwIdM",
+        "title": "How Deep Neural Networks Work - Full Course for Beginners",
+        "author": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=dPWYUELwIdM"
+      }
+    }
+  },
+  "3-3": {
+    "title": "Découpage du texte en unités",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Comprendre les chaînes de caractères.",
+      "objective": "Expliquer la tokenisation et analyser ses effets sur un modèle de langue.",
+      "introduction": "La tokenisation découpe un texte en unités appelées tokens. Une unité peut être un mot, un fragment ou un symbole. Un vocabulaire associe des identifiants à ces unités. Le découpage dépend du tokenizer et peut produire plusieurs fragments pour un mot rare.",
+      "theory": "Un vocabulaire de sous-mots limite le nombre d’unités inconnues. Le découpage peut varier selon la langue et les caractères. Lorsqu’un modèle impose une longueur maximale, les séquences longues doivent être traitées selon une règle explicite. Conservez les correspondances avec le texte original pour interpréter les résultats.",
+      "example": "Le mot « incompréhensible » peut être découpé en plusieurs fragments. Deux tokenizers peuvent produire des séquences de tailles différentes pour la même phrase.",
+      "code": "",
+      "diagram": "texte → fragments → identifiants → modèle",
+      "practice": "Comparez un découpage par espaces de « Bonjour, Léa ! » à un découpage séparant la ponctuation.",
+      "solution": "Le premier donne Bonjour, puis Léa puis !. Le second sépare aussi la virgule. Les identifiants dépendent du vocabulaire choisi.",
+      "challenge": "Comparez le nombre de fragments d’un mot courant et d’un mot composé avec un tokenizer donné.",
+      "challengeSolution": "Exécutez le même tokenizer sur les deux textes et décrivez les fragments produits.",
+      "questions": [
+        {
+          "prompt": "Un token est-il toujours un mot ?",
+          "options": [
+            "Non, il peut être un fragment",
+            "Oui, nécessairement",
+            "Il est toujours une phrase"
+          ],
+          "correct": 0,
+          "explanation": "Le découpage dépend du modèle."
+        },
+        {
+          "prompt": "Pourquoi conserver le tokenizer du modèle ?",
+          "options": [
+            "Pour augmenter arbitrairement la taille",
+            "Pour supprimer les accents systématiquement",
+            "Pour garder le vocabulaire attendu"
+          ],
+          "correct": 2,
+          "explanation": "Les identifiants doivent correspondre aux représentations apprises."
+        }
+      ],
+      "pitfall": "Ne comparez pas des longueurs en tokens comme si elles étaient des nombres de mots.",
+      "summary": "Le découpage influence la longueur et les entrées du modèle.",
+      "video": {
+        "id": "L5CR-k2ROu4",
+        "title": "Tokenization in NLP: Basics to Advanced Techniques | Natural Language Processing | Community Webinar",
+        "author": "Data Science Dojo",
+        "url": "https://www.youtube.com/watch?v=L5CR-k2ROu4"
+      }
+    }
+  },
+  "3-4": {
+    "title": "Évaluer un classifieur",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les proportions et les classes.",
+      "objective": "Calculer précision et rappel à partir d’une matrice de confusion.",
+      "introduction": "Une matrice de confusion compare classes prédites et réelles. La précision est VP/(VP+FP), le rappel VP/(VP+FN). Un seuil peut modifier le compromis entre ces mesures. Une évaluation doit utiliser des données distinctes de celles d’entraînement.",
+      "theory": "Les faux positifs sont des exemples négatifs prédits positifs. Les faux négatifs sont des positifs manqués. Le coût relatif de ces erreurs dépend de l’usage. Lorsque le modèle produit un score, le seuil transforme ce score en décision et modifie la matrice de confusion.",
+      "example": "Avec 8 vrais positifs, 2 faux positifs et 4 faux négatifs, la précision vaut 0,8 et le rappel environ 0,67.",
+      "code": "",
+      "diagram": "scores → seuil → classes → matrice de confusion",
+      "practice": "Calculez les deux mesures pour 12 VP, 3 FP et 6 FN. Expliquez le compromis.",
+      "solution": "La précision vaut 12/15 = 0,8 et le rappel 12/18 ≈ 0,67. Une baisse du seuil peut augmenter le rappel et aussi les faux positifs.",
+      "challenge": "Sur 100 observations, proposez une matrice contenant 20 positifs réels et 15 positifs détectés dont 12 corrects.",
+      "challengeSolution": "VP=12, FP=3, FN=8 et VN=77. Calculez précision 12/15 et rappel 12/20.",
+      "questions": [
+        {
+          "prompt": "Quel dénominateur utilise le rappel ?",
+          "options": [
+            "VP + FP",
+            "Tous les fichiers",
+            "VP + FN"
+          ],
+          "correct": 2,
+          "explanation": "Le rappel porte sur les positifs réels."
+        },
+        {
+          "prompt": "Pourquoi isoler un jeu de test ?",
+          "options": [
+            "Remplacer les étiquettes",
+            "Estimer la généralisation",
+            "Augmenter artificiellement la précision"
+          ],
+          "correct": 1,
+          "explanation": "Le test mesure les résultats sur des exemples non utilisés pour apprendre."
+        }
+      ],
+      "pitfall": "L’exactitude globale peut masquer une classe rare mal reconnue.",
+      "summary": "Choisissez les mesures selon les conséquences des erreurs.",
+      "video": {
+        "id": "nzs8LB8Il-s",
+        "title": "Precision, Recall, Confusion Matrix | Model Evaluation in ML",
+        "author": "ByteMonk",
+        "url": "https://www.youtube.com/watch?v=nzs8LB8Il-s"
+      }
+    }
+  },
+  "3-5": {
+    "title": "Surapprentissage et validation",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître entraînement et données de test.",
+      "objective": "Reconnaître le surapprentissage et choisir une validation adaptée.",
+      "introduction": "Un modèle surapprend lorsqu’il s’adapte aux particularités de l’entraînement et généralise mal. Une courbe d’apprentissage compare les pertes sur entraînement et validation. La régularisation limite certains paramètres ou comportements. Le jeu de test reste réservé à l’estimation finale.",
+      "theory": "Une séparation entraînement, validation et test permet de distinguer ajustement et estimation finale. Une validation croisée peut comparer des réglages lorsque les observations le permettent. Si des observations sont liées dans le temps ou par groupe, la séparation doit respecter cette structure.",
+      "example": "Un arbre très profond classe parfaitement les exemples d’entraînement mais échoue sur de nouveaux exemples. Réduire sa profondeur peut améliorer la validation.",
+      "code": "",
+      "diagram": "entraînement → choix sur validation → test final",
+      "practice": "Interprétez une perte entraînement de 0,05 et validation de 0,42 après plusieurs époques.",
+      "solution": "L’écart suggère un surapprentissage. Comparez des modèles moins complexes sur validation et gardez le test à part.",
+      "challenge": "Proposez une séparation pour des mesures répétées chez les mêmes individus.",
+      "challengeSolution": "Gardez les mesures d’un individu dans un seul ensemble afin d’éviter une comparaison artificiellement favorable.",
+      "questions": [
+        {
+          "prompt": "Que suggère une perte validation qui augmente seule ?",
+          "options": [
+            "Un jeu de test inutile",
+            "Un surapprentissage possible",
+            "Une amélioration certaine"
+          ],
+          "correct": 1,
+          "explanation": "La divergence invite à examiner la généralisation."
+        },
+        {
+          "prompt": "Quel jeu sert à choisir la profondeur ?",
+          "options": [
+            "La validation",
+            "Le test final répété",
+            "Les seuls noms de fichiers"
+          ],
+          "correct": 0,
+          "explanation": "La validation permet de comparer les choix."
+        }
+      ],
+      "pitfall": "Utiliser le test pour régler chaque paramètre biaise l’évaluation.",
+      "summary": "Comparez les pertes sur des ensembles séparés.",
+      "video": {
+        "id": "y7TgmbCCWag",
+        "title": "Overfitting Explained: Why Your Model Isn't Generalizing",
+        "author": "Sebastian Buzdugan",
+        "url": "https://www.youtube.com/watch?v=y7TgmbCCWag"
+      }
+    }
+  },
+  "4-1": {
+    "title": "Variables et types Python",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Savoir effectuer des calculs simples.",
+      "objective": "Manipuler nombres, chaînes et booléens avec des conversions explicites.",
+      "introduction": "Une variable Python lie un nom à un objet. Les types décrivent les opérations possibles. int représente les entiers, float les nombres flottants et str les chaînes. Une conversion int ou float peut échouer si la chaîne ne représente pas un nombre valide.",
+      "theory": "Les opérations dépendent du type des objets. L’opérateur + additionne des nombres et concatène des chaînes. Une saisie utilisateur est généralement une chaîne. Vérifiez qu’elle représente une valeur acceptable avant de calculer et distinguez une erreur de saisie d’un résultat numérique.",
+      "example": "prix = 12.5 et quantite = 3 donnent prix * quantite = 37.5. La chaîne « 3 » doit être convertie avant une multiplication numérique.",
+      "code": "quantite = int('4')\nprix = float('2.5')\ntotal = quantite * prix\nprint(total)  # 10.0",
+      "diagram": "saisie → conversion → calcul → affichage",
+      "practice": "Écrivez un calcul de total à partir des chaînes « 4 » et « 2.5 ».",
+      "solution": "Convertissez avec int et float puis multipliez. Le résultat numérique vaut 10.0.",
+      "challenge": "Calculez le prix de quatre articles à 2,75 à partir de deux saisies textuelles.",
+      "challengeSolution": "Convertissez la quantité en int et le prix en float, puis multipliez pour obtenir 11,0.",
+      "questions": [
+        {
+          "prompt": "Quel est le type de « 42 » ?",
+          "options": [
+            "int",
+            "bool",
+            "str"
+          ],
+          "correct": 2,
+          "explanation": "Les guillemets délimitent une chaîne."
+        },
+        {
+          "prompt": "Que produit « 3 » * 2 en Python ?",
+          "options": [
+            "5",
+            "« 33 »",
+            "6"
+          ],
+          "correct": 1,
+          "explanation": "Multiplier une chaîne par un entier la répète."
+        }
+      ],
+      "pitfall": "Additionner une chaîne et un entier sans conversion provoque une erreur de type.",
+      "summary": "Vérifiez les types avant les opérations numériques.",
+      "video": {
+        "id": "cQT33yu9pY8",
+        "title": "Python Variables - Python Tutorial for Beginners with Examples | Mosh",
+        "author": "Programming with Mosh",
+        "url": "https://www.youtube.com/watch?v=cQT33yu9pY8"
+      }
+    }
+  },
+  "4-2": {
+    "title": "Conditions et boucles",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les variables et comparaisons.",
+      "objective": "Écrire des décisions et parcourir une séquence.",
+      "introduction": "if exécute un bloc lorsque sa condition est vraie. elif ajoute une alternative et else traite le reste. for parcourt un itérable. while répète un bloc tant que sa condition reste vraie. L’indentation délimite les blocs Python.",
+      "theory": "Une condition peut combiner des comparaisons avec and, or et not. Une boucle for visite chaque élément sans gérer explicitement un indice. Une boucle while convient quand le nombre de répétitions dépend d’une condition évolutive. Testez les cas vide, minimal et limite.",
+      "example": "Pour chaque note d’une liste, une boucle ajoute un point de comptage si la note atteint 10. La condition est évaluée à chaque élément.",
+      "code": "notes = [9, 10, 12]\ncompteur = 0\nfor note in notes:\n    if note >= 10:\n        compteur += 1\nprint(compteur)  # 2",
+      "diagram": "collection → élément → condition → action",
+      "practice": "Comptez les nombres pairs de [2, 5, 8, 9].",
+      "solution": "Parcourez la liste et incrémentez le compteur si n % 2 == 0. Le résultat est 2.",
+      "challenge": "Comptez les notes au moins égales à 10 dans [9, 10, 12].",
+      "challengeSolution": "Deux éléments satisfont la condition. Vérifiez également le cas d’une liste vide.",
+      "questions": [
+        {
+          "prompt": "Que teste n % 2 == 0 ?",
+          "options": [
+            "L’égalité de deux listes",
+            "La divisibilité par 2",
+            "La longueur de n"
+          ],
+          "correct": 1,
+          "explanation": "Le reste nul indique un entier pair."
+        },
+        {
+          "prompt": "Quel risque présente while sans mise à jour ?",
+          "options": [
+            "Une boucle infinie",
+            "Une conversion automatique",
+            "Une liste triée"
+          ],
+          "correct": 0,
+          "explanation": "La condition peut rester vraie indéfiniment."
+        }
+      ],
+      "pitfall": "Choisissez for pour parcourir une collection et contrôlez la condition de while.",
+      "summary": "Une condition choisit une branche et une boucle répète une action.",
+      "video": {
+        "id": "DZwmZ8Usvnk",
+        "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
+        "author": "Corey Schafer",
+        "url": "https://www.youtube.com/watch?v=DZwmZ8Usvnk"
+      }
+    }
+  },
+  "4-3": {
+    "title": "Fonctions et paramètres",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître conditions et boucles.",
+      "objective": "Définir une fonction réutilisable et distinguer résultat et affichage.",
+      "introduction": "def crée une fonction avec des paramètres. return termine son exécution et fournit une valeur. Sans return explicite, la valeur renvoyée est None. Les noms locaux appartiennent à l’appel et facilitent l’isolation des calculs.",
+      "theory": "Une fonction gagne à avoir une responsabilité précise. Les paramètres rendent ses dépendances visibles. Une valeur par défaut facilite les appels courants si sa signification est claire. Testez les cas ordinaires et les limites, puis documentez les erreurs attendues pour que l’appelant puisse les traiter.",
+      "example": "def moyenne(notes) peut renvoyer sum(notes) / len(notes) après avoir traité la liste vide. L’appelant décide comment afficher le résultat.",
+      "code": "def moyenne(notes):\n    if not notes:\n        raise ValueError('Liste vide')\n    return sum(notes) / len(notes)\n\nassert moyenne([8, 12]) == 10",
+      "diagram": "arguments → fonction → valeur de retour",
+      "practice": "Écrivez une fonction aire_rectangle(longueur, largeur) et testez 3 et 4.",
+      "solution": "La fonction renvoie longueur * largeur. Pour 3 et 4, le résultat attendu est 12. Définissez le comportement pour les dimensions négatives.",
+      "challenge": "Définissez une fonction moyenne qui refuse une liste vide.",
+      "challengeSolution": "Testez une liste de deux notes et le cas vide. Une erreur explicite évite une division par zéro.",
+      "questions": [
+        {
+          "prompt": "Quel mot fournit le résultat à l’appelant ?",
+          "options": [
+            "return",
+            "print",
+            "for"
+          ],
+          "correct": 0,
+          "explanation": "print affiche alors que return transmet une valeur."
+        },
+        {
+          "prompt": "Pourquoi passer les dimensions en paramètres ?",
+          "options": [
+            "Pour supprimer le résultat",
+            "Pour éviter tout test",
+            "Pour réutiliser la fonction"
+          ],
+          "correct": 2,
+          "explanation": "Les paramètres permettent plusieurs appels indépendants."
+        }
+      ],
+      "pitfall": "Séparez calcul et présentation pour faciliter les tests.",
+      "summary": "Une fonction reçoit des entrées et renvoie un résultat testable.",
+      "video": {
+        "id": "NZMBVkTP3LA",
+        "title": "Python Functions for Beginners | Python tutorial",
+        "author": "Dave Gray",
+        "url": "https://www.youtube.com/watch?v=NZMBVkTP3LA"
+      }
+    }
+  },
+  "4-4": {
+    "title": "Listes et dictionnaires",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Savoir utiliser les boucles Python.",
+      "objective": "Choisir une collection ordonnée ou une association clé-valeur.",
+      "introduction": "Une liste conserve des éléments ordonnés accessibles par indice. Un dictionnaire associe des clés hachables à des valeurs. Une clé représente une identité logique, tandis qu’un indice représente une position. Les méthodes append et get répondent à des usages différents.",
+      "theory": "Une liste est mutable et sa position peut changer après insertion. Un dictionnaire associe des clés uniques à des valeurs. Pour compter des occurrences, utilisez la valeur précédente ou zéro puis ajoutez un. Choisissez une clé stable lorsque l’ordre des éléments peut évoluer.",
+      "example": "Une liste contient les titres de cours dans leur ordre. Un dictionnaire associe chaque identifiant de cours à son titre.",
+      "code": "comptes = {}\nfor lettre in 'cacao':\n    comptes[lettre] = comptes.get(lettre, 0) + 1\nprint(comptes)",
+      "diagram": "éléments → clés → valeurs associées",
+      "practice": "Construisez une liste de trois notes et un dictionnaire nom vers note. Consultez une clé absente avec get.",
+      "solution": "get renvoie None par défaut pour une clé absente. L’accès par crochets à cette clé lèverait KeyError.",
+      "challenge": "Comptez les lettres de « cacao » avec un dictionnaire.",
+      "challengeSolution": "Les comptes sont c=2, a=2 et o=1. Comparez à la longueur totale du mot.",
+      "questions": [
+        {
+          "prompt": "Quel choix convient à une recherche par identifiant ?",
+          "options": [
+            "Une chaîne concaténée",
+            "Un indice arbitraire",
+            "Un dictionnaire"
+          ],
+          "correct": 2,
+          "explanation": "Les clés associent directement identifiants et valeurs."
+        },
+        {
+          "prompt": "Quel est le premier indice d’une liste ?",
+          "options": [
+            "−2",
+            "0",
+            "1"
+          ],
+          "correct": 1,
+          "explanation": "Les indices positifs commencent à zéro."
+        }
+      ],
+      "pitfall": "Ne supposez pas qu’un dictionnaire accepte une liste comme clé.",
+      "summary": "Les collections répondent à des besoins d’accès différents.",
+      "video": {
+        "id": "beA8IsY3mQs",
+        "title": "Collections | Python for Beginners [25 of 44]",
+        "author": "Microsoft Developer",
+        "url": "https://www.youtube.com/watch?v=beA8IsY3mQs"
+      }
+    }
+  },
+  "4-5": {
+    "title": "Lire et écrire des fichiers",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les chaînes et les boucles.",
+      "objective": "Lire un fichier texte et gérer sa fermeture avec with.",
+      "introduction": "open ouvre un fichier avec un mode explicite. Le mode r lit, w écrit en remplaçant le contenu et a ajoute à la fin. Un gestionnaire with ferme le fichier même si une erreur survient. Précisez encoding pour rendre le décodage prévisible.",
+      "theory": "L’itération ligne par ligne évite de charger tout le fichier en mémoire. Un fichier peut contenir des lignes vides ou des valeurs inattendues. Décidez si vous les ignorez ou les signalez. Pour une écriture, choisissez explicitement entre création, remplacement et ajout.",
+      "example": "with open(\"notes.txt\", encoding=\"utf-8\") as fichier: permet d’itérer sur les lignes. strip retire les espaces et sauts de ligne aux extrémités.",
+      "code": "with open('notes.txt', encoding='utf-8') as fichier:\n    total = sum(int(ligne.strip()) for ligne in fichier if ligne.strip())\nprint(total)",
+      "diagram": "ouverture → lecture → conversion → fermeture",
+      "practice": "Lisez un fichier de trois nombres et calculez leur somme sans modifier le fichier.",
+      "solution": "Convertissez chaque ligne avec int après nettoyage. Additionnez les valeurs et signalez une ligne invalide.",
+      "challenge": "Lisez des notes séparées par des lignes et ignorez seulement les lignes vides.",
+      "challengeSolution": "Nettoyez chaque ligne, convertissez les valeurs valides et signalez le numéro d’une ligne invalide.",
+      "questions": [
+        {
+          "prompt": "Quel mode remplace le contenu ?",
+          "options": [
+            "a",
+            "w",
+            "r"
+          ],
+          "correct": 1,
+          "explanation": "Le mode w tronque le fichier existant."
+        },
+        {
+          "prompt": "Que garantit with pour le fichier ?",
+          "options": [
+            "Sa fermeture en sortie du bloc",
+            "La validité de chaque nombre",
+            "Une écriture automatique"
+          ],
+          "correct": 0,
+          "explanation": "Le gestionnaire libère la ressource même en cas d’exception."
+        }
+      ],
+      "pitfall": "Évitez d’ouvrir en w un fichier que vous souhaitez seulement lire.",
+      "summary": "Choisissez le mode et l’encodage avant de traiter les lignes.",
+      "video": {
+        "id": "Uh2ebFW8OYM",
+        "title": "Python Tutorial: File Objects - Reading and Writing to Files",
+        "author": "Corey Schafer",
+        "url": "https://www.youtube.com/watch?v=Uh2ebFW8OYM"
+      }
+    }
+  },
+  "5-1": {
+    "title": "Moyenne et dispersion",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les fractions et les carrés.",
+      "objective": "Calculer moyenne, variance et écart type d’une population.",
+      "introduction": "La moyenne est la somme divisée par l’effectif. La variance de population est la moyenne des écarts au carré à la moyenne. L’écart type est sa racine carrée et retrouve l’unité initiale. Pour estimer une variance à partir d’un échantillon, on utilise souvent le diviseur n−1.",
+      "theory": "Deux ensembles peuvent avoir la même moyenne et des dispersions différentes. La médiane résiste mieux à certaines valeurs extrêmes. L’écart type résume la dispersion autour de la moyenne, mais il ne décrit pas à lui seul la forme d’une distribution. Examinez aussi un histogramme.",
+      "example": "Pour 2, 4, 6, la moyenne vaut 4 et la variance de population vaut (4+0+4)/3 = 8/3. L’écart type est environ 1,63.",
+      "code": "",
+      "diagram": "valeurs → moyenne → écarts → variance → écart type",
+      "practice": "Calculez moyenne et variance de population de 1, 3, 5.",
+      "solution": "La moyenne vaut 3, la variance 8/3 et l’écart type environ 1,63. Précisez le diviseur utilisé.",
+      "challenge": "Comparez [3, 3, 3] et [1, 3, 5].",
+      "challengeSolution": "Les moyennes valent 3. La première variance est nulle, la seconde positive.",
+      "questions": [
+        {
+          "prompt": "Quelle unité a la variance ?",
+          "options": [
+            "L’unité initiale toujours",
+            "Aucune valeur numérique",
+            "L’unité initiale au carré"
+          ],
+          "correct": 2,
+          "explanation": "Les écarts sont élevés au carré."
+        },
+        {
+          "prompt": "Quel indicateur est sensible aux valeurs extrêmes ?",
+          "options": [
+            "La catégorie nominale",
+            "La moyenne",
+            "Le nombre de colonnes"
+          ],
+          "correct": 1,
+          "explanation": "Une valeur extrême déplace la somme."
+        }
+      ],
+      "pitfall": "Ne mélangez pas les conventions de population et d’échantillon.",
+      "summary": "La moyenne décrit le centre et l’écart type la dispersion.",
+      "video": {
+        "id": "SzZ6GpcfoQY",
+        "title": "Calculating the Mean, Variance and Standard Deviation, Clearly Explained!!!",
+        "author": "StatQuest with Josh Starmer",
+        "url": "https://www.youtube.com/watch?v=SzZ6GpcfoQY"
+      }
+    }
+  },
+  "5-2": {
+    "title": "Nettoyage de données avec pandas",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les tableaux et les valeurs manquantes.",
+      "objective": "Diagnostiquer les types, doublons et valeurs absentes.",
+      "introduction": "Un DataFrame organise des colonnes indexées. isna repère les valeurs manquantes et duplicated les lignes répétées selon un critère. Le traitement dépend du sens des données. Une valeur absente peut signaler une mesure non réalisée plutôt qu’un zéro.",
+      "theory": "Une transformation doit garder une trace des lignes concernées. Convertir une date ambiguë demande de connaître le format. Un doublon exact peut être différent d’un doublon métier. Vérifiez le nombre de lignes avant et après chaque étape et gardez les données brutes disponibles.",
+      "example": "Dans des ventes, une date manquante empêche une agrégation mensuelle. Une quantité absente demande une vérification avant toute imputation.",
+      "code": "import pandas as pd\ndf = pd.DataFrame({'quantite': [2, None, 4]})\nprint(df.isna().sum())",
+      "diagram": "données brutes → diagnostics → règles → données propres",
+      "practice": "Proposez un plan pour une table avec dates, quantités et lignes répétées.",
+      "solution": "Inspectez dtypes et isna().sum(), vérifiez les clés des doublons, convertissez les dates puis documentez chaque exclusion ou imputation.",
+      "challenge": "Deux commandes ont le même montant mais des identifiants différents. Faut-il en retirer une ?",
+      "challengeSolution": "Non, le montant seul ne définit pas l’identité d’une commande. Vérifiez les identifiants et la source.",
+      "questions": [
+        {
+          "prompt": "Pourquoi ne pas remplacer tous les absents par zéro ?",
+          "options": [
+            "Cela crée toujours une nouvelle colonne",
+            "Zéro peut avoir un sens différent",
+            "Pandas interdit zéro"
+          ],
+          "correct": 1,
+          "explanation": "Une absence et une mesure nulle ne sont pas équivalentes."
+        },
+        {
+          "prompt": "Que vérifie duplicated ?",
+          "options": [
+            "La répétition selon les colonnes choisies",
+            "La moyenne",
+            "La qualité graphique"
+          ],
+          "correct": 0,
+          "explanation": "Le critère de comparaison doit correspondre à l’identité d’une ligne."
+        }
+      ],
+      "pitfall": "Supprimer sans examiner les clés peut effacer des observations valides.",
+      "summary": "Nettoyer exige des règles explicites liées au sens des données.",
+      "video": {
+        "id": "bDhvCp3_lYw",
+        "title": "Data Cleaning in Pandas | Python Pandas Tutorials",
+        "author": "Alex The Analyst",
+        "url": "https://www.youtube.com/watch?v=bDhvCp3_lYw"
+      }
+    }
+  },
+  "5-3": {
+    "title": "Visualisation avec Matplotlib",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les séries numériques et catégories.",
+      "objective": "Choisir un graphique adapté et annoter ses axes.",
+      "introduction": "Une figure contient un ou plusieurs axes. Une courbe représente une évolution ordonnée, un histogramme une distribution et un nuage de points une relation entre variables. Le choix des échelles influence l’interprétation. Les unités et la source rendent le graphique lisible.",
+      "theory": "Un graphique répond à une question. Un nuage de points montre chaque observation selon deux coordonnées. Une couleur peut représenter une catégorie si la légende la décrit. Évitez de superposer trop de séries et indiquez les unités afin que les comparaisons restent interprétables.",
+      "example": "Les ventes quotidiennes se lisent sur une courbe datée. Un histogramme des montants révèle leur répartition indépendamment de la date.",
+      "code": "import matplotlib.pyplot as plt\nplt.plot([1, 2, 3], [8, 11, 9])\nplt.xlabel('Mois')\nplt.ylabel('Ventes')\nplt.show()",
+      "diagram": "question → variables → type de graphique → annotation",
+      "practice": "Choisissez un graphique pour les ventes mensuelles et un autre pour la distribution des paniers.",
+      "solution": "Utilisez une courbe mensuelle et un histogramme des paniers. Ajoutez titres, unités et période.",
+      "challenge": "Visualisez la relation entre durée de trajet et distance.",
+      "challengeSolution": "Placez la distance en abscisse et la durée en ordonnée, puis indiquez les unités et examinez les points atypiques.",
+      "questions": [
+        {
+          "prompt": "Quel graphique montre une distribution ?",
+          "options": [
+            "Un histogramme",
+            "Une légende seule",
+            "Un titre"
+          ],
+          "correct": 0,
+          "explanation": "Les classes de valeurs indiquent les effectifs."
+        },
+        {
+          "prompt": "Que doit préciser un axe de montants ?",
+          "options": [
+            "Le nom de l’éditeur",
+            "La couleur préférée",
+            "Son unité monétaire"
+          ],
+          "correct": 2,
+          "explanation": "Une unité permet de lire les valeurs."
+        }
+      ],
+      "pitfall": "Une échelle tronquée peut exagérer certaines différences.",
+      "summary": "La forme du graphique doit répondre à une question précise.",
+      "video": {
+        "id": "axSTGczvYIE",
+        "title": "Matplotlib Mega-Tutorial - Data visualization in Python",
+        "author": "Project Data Science",
+        "url": "https://www.youtube.com/watch?v=axSTGczvYIE"
+      }
+    }
+  },
+  "5-4": {
+    "title": "Régression linéaire",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Comprendre moyenne et fonction affine.",
+      "objective": "Interpréter pente, intercept et résidus.",
+      "introduction": "Une régression linéaire ajuste une relation y = a x + b. Les moindres carrés minimisent la somme des résidus au carré. La pente exprime la variation prédite de y pour une unité de x. Un résidu est la différence entre observation et prédiction.",
+      "theory": "Les résidus aident à examiner les limites du modèle. Une structure courbe dans les résidus peut signaler que la relation linéaire est insuffisante. Une pente estimée dépend de l’échelle des variables. Comparez les prédictions à une référence et vérifiez-les sur des observations distinctes.",
+      "example": "Pour y = 2x + 3, x = 4 donne 11. Une observation de 13 a un résidu de 2. L’ajustement ne prouve pas une relation causale.",
+      "code": "def prediction(x):\n    return 3 * x + 2\n\nprint(prediction(1), prediction(5))  # 5, 17",
+      "diagram": "observations → ajustement → prédictions → résidus",
+      "practice": "Calculez les prédictions pour x = 1 et 5 avec y = 3x + 2, puis le résidu si y observé vaut 20 au second point.",
+      "solution": "Les prédictions sont 5 et 17. Le résidu du second point vaut 3.",
+      "challenge": "Interprétez une pente de 4 euros par unité et un intercept de 10 euros.",
+      "challengeSolution": "Une unité supplémentaire augmente la prédiction de 4 euros dans le domaine étudié. L’intercept correspond à x=0 si cette valeur a un sens.",
+      "questions": [
+        {
+          "prompt": "Que représente la pente ?",
+          "options": [
+            "Le nombre de lignes",
+            "Le résidu total",
+            "La variation prédite par unité de x"
+          ],
+          "correct": 2,
+          "explanation": "Elle donne la variation selon le modèle."
+        },
+        {
+          "prompt": "Que minimisent les moindres carrés ?",
+          "options": [
+            "Le nombre de variables uniquement",
+            "La somme des résidus au carré",
+            "La somme des titres"
+          ],
+          "correct": 1,
+          "explanation": "Les écarts sont mis au carré pour mesurer leur taille."
+        }
+      ],
+      "pitfall": "Évitez d’extrapoler très loin du domaine observé.",
+      "summary": "Une droite ajustée résume une association selon des hypothèses.",
+      "video": {
+        "id": "xLdvMG5qAmo",
+        "title": "Linear Regression in Machine Learning | Linear Regression Tutorial [With Project] | Intellipaat",
+        "author": "Intellipaat",
+        "url": "https://www.youtube.com/watch?v=xLdvMG5qAmo"
+      }
+    }
+  },
+  "5-5": {
+    "title": "Analyse exploratoire",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître statistiques descriptives et graphiques.",
+      "objective": "Organiser une exploration reproductible d’un jeu de données.",
+      "introduction": "L’analyse exploratoire cherche des structures, anomalies et questions. Commencez par les dimensions et types, puis examinez valeurs manquantes et distributions. Comparez les groupes avec des mesures adaptées. Consignez les transformations pour que l’analyse puisse être reproduite.",
+      "theory": "Une exploration doit poser des questions avant de multiplier les graphiques. Comparez des groupes de tailles différentes avec des mesures normalisées. Une anomalie peut être une erreur ou un événement réel rare. Documentez les vérifications avant de décider de la conserver ou de la corriger.",
+      "example": "Une table de trajets peut contenir des durées nulles et des valeurs extrêmes. Vérifiez leur origine avant d’interpréter les moyennes par ligne.",
+      "code": "",
+      "diagram": "question → profil des données → comparaison → limites",
+      "practice": "Décrivez une exploration d’un tableau de trajets avec date, ligne et durée.",
+      "solution": "Contrôlez types et absences, visualisez la distribution, comparez médianes par ligne et examinez les trajets atypiques.",
+      "challenge": "Comparez les durées de deux lignes avec des effectifs différents.",
+      "challengeSolution": "Présentez effectifs et médianes avec une distribution par ligne et examinez les valeurs extrêmes.",
+      "questions": [
+        {
+          "prompt": "Pourquoi explorer avant de modéliser ?",
+          "options": [
+            "Pour éviter de lire les données",
+            "Pour repérer structures et anomalies",
+            "Pour garantir une causalité"
+          ],
+          "correct": 1,
+          "explanation": "Les diagnostics orientent les choix suivants."
+        },
+        {
+          "prompt": "Que faut-il conserver ?",
+          "options": [
+            "Les transformations effectuées",
+            "Seulement le graphique final",
+            "Seulement le nom du fichier"
+          ],
+          "correct": 0,
+          "explanation": "Un journal permet de reproduire les résultats."
+        }
+      ],
+      "pitfall": "Ne concluez pas à une causalité à partir d’une corrélation.",
+      "summary": "Une exploration documentée prépare des analyses fiables.",
+      "video": {
+        "id": "Avo19Xh4jNw",
+        "title": "Exploratory Data Analysis in Python for Beginners",
+        "author": "DataCamp",
+        "url": "https://www.youtube.com/watch?v=Avo19Xh4jNw"
+      }
+    }
+  },
+  "6-1": {
+    "title": "Modèles de service du cloud",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les rôles d’un serveur et d’une application.",
+      "objective": "Comparer IaaS, PaaS et SaaS selon les responsabilités.",
+      "introduction": "Le cloud fournit des ressources à la demande. IaaS fournit calcul, réseau et stockage virtualisés. PaaS ajoute un environnement d’exécution géré. SaaS fournit une application utilisable directement. La frontière de gestion varie selon le modèle choisi.",
+      "theory": "Un service géré réduit certaines tâches d’exploitation, mais l’équipe conserve des décisions sur les données et les besoins de capacité. Comparez les modèles à partir d’une même application. La facilité de déploiement, la maîtrise de l’environnement et les coûts peuvent conduire à des choix différents.",
+      "example": "Une équipe déploie son application sur une machine virtuelle en IaaS ou sur une plateforme qui gère l’exécution en PaaS. Un logiciel de bureautique en ligne relève du SaaS.",
+      "code": "",
+      "diagram": "besoin → modèle de service → responsabilités",
+      "practice": "Classez une messagerie en ligne, une machine virtuelle et une plateforme de déploiement.",
+      "solution": "La messagerie est SaaS, la machine virtuelle IaaS et la plateforme PaaS. Précisez ce que l’équipe doit encore gérer.",
+      "challenge": "Comparez le déploiement d’un site sur VM et sur plateforme gérée.",
+      "challengeSolution": "Listez système, environnement d’exécution, application et données avec le responsable de chaque couche.",
+      "questions": [
+        {
+          "prompt": "Quel modèle fournit une application prête à utiliser ?",
+          "options": [
+            "IaaS",
+            "PaaS",
+            "SaaS"
+          ],
+          "correct": 2,
+          "explanation": "Le logiciel est livré comme service."
+        },
+        {
+          "prompt": "Quel modèle laisse gérer le système invité ?",
+          "options": [
+            "Aucun jamais",
+            "IaaS",
+            "SaaS"
+          ],
+          "correct": 1,
+          "explanation": "Une machine virtuelle IaaS laisse ce travail au client."
+        }
+      ],
+      "pitfall": "Le cloud ne signifie pas absence de gestion des coûts et capacités.",
+      "summary": "Comparez les modèles à partir de la responsabilité conservée.",
+      "video": {
+        "id": "-r4efSMztyI",
+        "title": "Introduction to Cloud Computing - the Basics SaaS, PaaS, IaaS and more",
+        "author": "Learning and Technology with Frank",
+        "url": "https://www.youtube.com/watch?v=-r4efSMztyI"
+      }
+    }
+  },
+  "6-2": {
+    "title": "Machines virtuelles",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître processeur, mémoire et système d’exploitation.",
+      "objective": "Décrire le rôle de l’hyperviseur et les ressources attribuées.",
+      "introduction": "Une machine virtuelle exécute un système invité sur du matériel virtualisé. L’hyperviseur partage les ressources physiques entre invités. Chaque machine dispose de mémoire et de processeurs virtuels. Une image décrit un état de disque utilisé pour créer une instance.",
+      "theory": "La virtualisation permet de consolider plusieurs systèmes sur un hôte. Les vCPU sont des ressources planifiées par l’hyperviseur. Une charge simultanée peut créer une contention. Mesurez donc l’utilisation et les temps de réponse avant de modifier les allocations.",
+      "example": "Un laboratoire lance deux machines de 2 vCPU et 4 Go chacune. Leur capacité déclarée ne suffit pas à déterminer la charge réelle de l’hôte.",
+      "code": "",
+      "diagram": "matériel → hyperviseur → systèmes invités → applications",
+      "practice": "Dessinez un hôte avec deux invités et indiquez mémoire et disque attribués.",
+      "solution": "Placez l’hyperviseur entre l’hôte et les invités. Chaque invité possède son système et ses ressources virtuelles.",
+      "challenge": "Deux VM utilisent chacune 4 Go sur un hôte de 8 Go. Que faut-il encore examiner ?",
+      "challengeSolution": "Le système hôte et l’hyperviseur consomment aussi de la mémoire. Vérifiez la charge et la marge disponible.",
+      "questions": [
+        {
+          "prompt": "Que fournit l’hyperviseur ?",
+          "options": [
+            "Un fichier CSV",
+            "Des ressources virtualisées",
+            "Un navigateur uniquement"
+          ],
+          "correct": 1,
+          "explanation": "Il organise le partage du matériel."
+        },
+        {
+          "prompt": "Une image et une instance sont-elles identiques ?",
+          "options": [
+            "Non, l’instance est une exécution issue de l’image",
+            "Oui toujours",
+            "Une image est un processeur"
+          ],
+          "correct": 0,
+          "explanation": "Une image sert de base à une instance."
+        }
+      ],
+      "pitfall": "Allouer davantage de mémoire que l’hôte ne garantit pas sa disponibilité simultanée.",
+      "summary": "Une VM isole un système invité et consomme des ressources de l’hôte.",
+      "video": {
+        "id": "mQP0wqNT_DI",
+        "title": "Virtual Machines explained in 15 Mins",
+        "author": "TechWorld with Nana",
+        "url": "https://www.youtube.com/watch?v=mQP0wqNT_DI"
+      }
+    }
+  },
+  "6-3": {
+    "title": "Conteneurs et images",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les processus et fichiers d’un système.",
+      "objective": "Distinguer image et conteneur et décrire leur cycle de vie.",
+      "introduction": "Une image de conteneur assemble des couches de fichiers et une configuration d’exécution. Un conteneur est une instance de cette image. Les conteneurs partagent le noyau de l’hôte. Un volume conserve des données au-delà du remplacement d’une instance.",
+      "theory": "Les couches d’une image peuvent être réutilisées lors d’une construction. La configuration décrit la commande de démarrage. Une instance crée une couche d’écriture distincte. Séparez les données durables de cette couche pour pouvoir remplacer l’application sans perdre son état.",
+      "example": "Une application de catalogue est empaquetée avec ses dépendances. Deux conteneurs peuvent partir de la même image et écrire dans des volumes distincts.",
+      "code": "",
+      "diagram": "image → instances → volumes persistants",
+      "practice": "Décrivez le déploiement d’une nouvelle version en conservant les données du catalogue.",
+      "solution": "Construisez une nouvelle image, démarrez une instance avec le volume prévu et vérifiez les données avant de retirer l’ancienne instance.",
+      "challenge": "Une instance écrit un rapport puis est remplacée. Comment retrouver le rapport ?",
+      "challengeSolution": "Montez un volume persistant au chemin de sortie et vérifiez le rapport depuis la nouvelle instance.",
+      "questions": [
+        {
+          "prompt": "Que représente une image ?",
+          "options": [
+            "Un modèle d’exécution en couches",
+            "Un processus déjà actif",
+            "Un volume toujours modifiable"
+          ],
+          "correct": 0,
+          "explanation": "L’image sert de base aux conteneurs."
+        },
+        {
+          "prompt": "Où conserver les données durables ?",
+          "options": [
+            "Seulement dans la couche éphémère",
+            "Dans le nom du conteneur",
+            "Dans un volume adapté"
+          ],
+          "correct": 2,
+          "explanation": "La couche d’instance peut disparaître."
+        }
+      ],
+      "pitfall": "Ne confondez pas l’arrêt d’un conteneur avec la suppression d’une image.",
+      "summary": "L’image décrit et le conteneur exécute.",
+      "video": {
+        "id": "17Bl31rlnRM",
+        "title": "Docker Tutorial for Beginners - What is Docker? Introduction to Containers",
+        "author": "Kunal Kushwaha",
+        "url": "https://www.youtube.com/watch?v=17Bl31rlnRM"
+      }
+    }
+  },
+  "6-4": {
+    "title": "Orchestration avec Kubernetes",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les conteneurs et les réplicas.",
+      "objective": "Relier Pod, Deployment et Service dans un déploiement.",
+      "introduction": "Un Pod est l’unité de déploiement contenant un ou plusieurs conteneurs. Un Deployment décrit l’état souhaité et gère des réplicas. Un Service fournit un point d’accès stable vers un ensemble de Pods sélectionnés par leurs labels. Le contrôleur rapproche état réel et état souhaité.",
+      "theory": "Le contrôleur observe périodiquement les ressources et demande des changements pour atteindre l’état souhaité. Un déploiement peut remplacer progressivement les Pods lors d’une mise à jour. Les sondes de disponibilité indiquent quand une instance est prête à recevoir du trafic.",
+      "example": "Un catalogue utilise trois réplicas derrière un Service. Si un Pod disparaît, le contrôleur cherche à rétablir le nombre souhaité.",
+      "code": "",
+      "diagram": "Deployment → ReplicaSet → Pods ← Service",
+      "practice": "Schématisez un Service et trois Pods portant le label app=catalogue.",
+      "solution": "Le Service sélectionne les Pods correspondants. Le Deployment maintient les réplicas à partir d’un modèle de Pod.",
+      "challenge": "Une application demande trois réplicas et un seul est disponible. Que décrit cet écart ?",
+      "challengeSolution": "Le contrôleur n’a pas encore atteint l’état souhaité. Examinez les événements et l’état des Pods avant de conclure.",
+      "questions": [
+        {
+          "prompt": "Quel objet maintient des réplicas ?",
+          "options": [
+            "Service seul",
+            "Un fichier texte",
+            "Deployment"
+          ],
+          "correct": 2,
+          "explanation": "Le contrôleur du Deployment rapproche état et spécification."
+        },
+        {
+          "prompt": "Comment un Service sélectionne-t-il des Pods ?",
+          "options": [
+            "Par leur taille de fichier",
+            "Par des labels correspondants",
+            "Par leur ordre alphabétique"
+          ],
+          "correct": 1,
+          "explanation": "Les sélecteurs correspondent aux labels."
+        }
+      ],
+      "pitfall": "Des labels incohérents peuvent laisser un Service sans destination.",
+      "summary": "Le déploiement décrit les réplicas et le service leur accès.",
+      "video": {
+        "id": "d6WC5n9G_sM",
+        "title": "Kubernetes Course - Full Beginners Tutorial (Containerize Your Apps!)",
+        "author": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=d6WC5n9G_sM"
+      }
+    }
+  },
+  "6-5": {
+    "title": "Fonctions sans serveur",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les événements et fonctions.",
+      "objective": "Décrire le déclenchement et les limites d’une fonction gérée.",
+      "introduction": "Une fonction sans serveur s’exécute en réponse à un événement sur une infrastructure gérée. Le fournisseur prend en charge l’allocation des instances. Le temps de démarrage et les limites de durée influencent la conception. L’état durable doit être conservé dans un stockage externe adapté.",
+      "theory": "Une fonction peut être invoquée plusieurs fois pour un événement. Une conception idempotente produit le même résultat logique malgré une répétition. Le coût dépend notamment du nombre d’appels et de la durée. Les traitements longs peuvent nécessiter une autre organisation.",
+      "example": "Un dépôt de fichier déclenche une fonction qui produit une miniature et écrit son résultat dans le stockage. Deux événements peuvent arriver pour le même fichier.",
+      "code": "",
+      "diagram": "événement → fonction → stockage → résultat",
+      "practice": "Décrivez une fonction de génération de miniature qui supporte une répétition d’événement.",
+      "solution": "Identifiez le fichier et sa version, vérifiez si le résultat existe et écrivez de façon à produire le même résultat lors d’un nouvel appel.",
+      "challenge": "Une miniature est demandée deux fois pour la même version. Définissez le résultat attendu.",
+      "challengeSolution": "Utilisez un identifiant stable de fichier et de version pour obtenir une seule miniature logique.",
+      "questions": [
+        {
+          "prompt": "Qu’est-ce qui déclenche une fonction événementielle ?",
+          "options": [
+            "Une mémoire permanente",
+            "Un événement configuré",
+            "Un titre de cours"
+          ],
+          "correct": 1,
+          "explanation": "Le déclencheur transmet un contexte d’exécution."
+        },
+        {
+          "prompt": "Où placer un résultat durable ?",
+          "options": [
+            "Dans un stockage persistant",
+            "Uniquement dans une variable locale",
+            "Dans le nom de fonction"
+          ],
+          "correct": 0,
+          "explanation": "Une instance peut être arrêtée après exécution."
+        }
+      ],
+      "pitfall": "Une variable en mémoire ne constitue pas un stockage durable.",
+      "summary": "Les fonctions traitent des événements avec un état durable externe.",
+      "video": {
+        "id": "Lkmok3yPqFM",
+        "title": "Serverless Computing For Beginners | What is Serverless Computing | Cloud Computing | Great Learning",
+        "author": "Great Learning",
+        "url": "https://www.youtube.com/watch?v=Lkmok3yPqFM"
+      }
+    }
+  },
+  "8-1": {
+    "title": "Cycle de développement mobile",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les principes d’une application à écrans.",
+      "objective": "Planifier un parcours mobile et ses étapes de réalisation.",
+      "introduction": "Le cycle commence par les besoins et les scénarios d’usage. La conception décrit écrans et transitions. L’implémentation est suivie de tests sur tailles et plateformes ciblées. Les retours d’usage alimentent les versions suivantes.",
+      "theory": "Les contraintes mobiles incluent taille d’écran, orientation et interruptions. Décrivez ce qui arrive si l’utilisateur quitte puis reprend une tâche. Les tests doivent couvrir les transitions et les états vides, ainsi que le parcours nominal. Priorisez les tâches fréquentes dans une première version.",
+      "example": "Une application de bibliothèque commence par rechercher un livre, consulter sa fiche et réserver. Une première version peut limiter le parcours à ces trois écrans.",
+      "code": "",
+      "diagram": "besoin → scénario → écrans → tests → révision",
+      "practice": "Définissez trois critères de réussite pour ce parcours.",
+      "solution": "Vérifiez qu’un livre est trouvé, que sa disponibilité est comprise et que la confirmation indique la réservation enregistrée.",
+      "challenge": "Un lecteur quitte une réservation avant confirmation. Quel état afficher au retour ?",
+      "challengeSolution": "Distinguez réservation confirmée et brouillon local. Affichez la dernière situation connue et permettez de reprendre.",
+      "questions": [
+        {
+          "prompt": "Que décrit un scénario d’usage ?",
+          "options": [
+            "Une couleur seulement",
+            "Une liste de fichiers sans but",
+            "Un objectif et des étapes utilisateur"
+          ],
+          "correct": 2,
+          "explanation": "Le scénario relie intention et actions."
+        },
+        {
+          "prompt": "Pourquoi tester plusieurs tailles ?",
+          "options": [
+            "Pour remplacer tous les tests",
+            "Les contraintes d’affichage varient",
+            "Les textes ont toujours la même largeur"
+          ],
+          "correct": 1,
+          "explanation": "Les dimensions influencent la disposition."
+        }
+      ],
+      "pitfall": "Un écran unique ne représente pas tout le parcours.",
+      "summary": "Les scénarios guident conception, réalisation et vérification.",
+      "video": {
+        "id": "FjrKMcnKahY",
+        "title": "Android App Development Tutorial for Beginners - Your First App",
+        "author": "freeCodeCamp.org",
+        "url": "https://www.youtube.com/watch?v=FjrKMcnKahY"
+      }
+    }
+  },
+  "8-2": {
+    "title": "Disposition mobile adaptative",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les dimensions et composants d’interface.",
+      "objective": "Organiser un écran sur des tailles variables.",
+      "introduction": "Une disposition mobile répartit les zones selon l’espace disponible. Les unités relatives et contraintes permettent aux éléments de s’ajuster. La hiérarchie visuelle place les actions importantes au premier plan. Des zones tactiles suffisamment larges facilitent l’interaction.",
+      "theory": "Une largeur disponible varie avec les marges et la taille du texte. Utilisez des contraintes plutôt qu’un positionnement absolu pour les contenus ordinaires. Les éléments peuvent s’empiler lorsque l’espace manque. Testez avec des libellés longs et une taille de texte augmentée.",
+      "example": "Une fiche livre affiche image, titre et bouton sur téléphone. Sur tablette, l’image peut occuper une colonne et le texte une seconde.",
+      "code": "",
+      "diagram": "largeur disponible → contraintes → disposition",
+      "practice": "Dessinez une fiche à 390 et 768 pixels de largeur.",
+      "solution": "À 390 pixels empilez les blocs. À 768 pixels utilisez deux colonnes si le texte reste lisible. Vérifiez les libellés longs.",
+      "challenge": "Une fiche contient un titre très long et deux actions. Proposez une disposition étroite.",
+      "challengeSolution": "Laissez le titre revenir à la ligne et empilez les actions si leur largeur cumulée dépasse l’espace.",
+      "questions": [
+        {
+          "prompt": "Que privilégier sur une petite largeur ?",
+          "options": [
+            "Un texte tronqué partout",
+            "Une hiérarchie lisible",
+            "Une largeur fixe supérieure à l’écran"
+          ],
+          "correct": 1,
+          "explanation": "L’espace disponible guide la disposition."
+        },
+        {
+          "prompt": "Pourquoi laisser les textes revenir à la ligne ?",
+          "options": [
+            "Pour éviter leur coupure",
+            "Pour cacher une action",
+            "Pour réduire leur sens"
+          ],
+          "correct": 0,
+          "explanation": "Le retour à la ligne préserve la lecture."
+        }
+      ],
+      "pitfall": "Vérifiez les cas de texte agrandi et les libellés longs.",
+      "summary": "Une disposition s’adapte au contenu et aux dimensions.",
+      "video": {
+        "id": "9U_JT9NoL2s",
+        "title": "Mobile design & layout (Lesson 1.2)",
+        "author": "Bubble",
+        "url": "https://www.youtube.com/watch?v=9U_JT9NoL2s"
+      }
+    }
+  },
+  "8-3": {
+    "title": "Navigation mobile",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les écrans et interactions.",
+      "objective": "Choisir entre onglets et pile de navigation.",
+      "introduction": "Une pile ajoute un écran au-dessus du précédent et permet un retour. Des onglets donnent accès à des destinations principales persistantes. Les transitions doivent préserver le contexte attendu. Un écran de détail peut être ouvert depuis plusieurs entrées.",
+      "theory": "Le bouton retour doit conduire à l’état précédent attendu. Un lien profond peut ouvrir directement un détail sans passage par la liste. Prévoyez alors une destination de retour explicite. Évitez de multiplier les niveaux lorsque les destinations principales suffisent.",
+      "example": "Un catalogue et une bibliothèque sont deux onglets. Une fiche de cours s’ouvre dans une pile depuis le catalogue puis permet de revenir à la liste.",
+      "code": "",
+      "diagram": "onglet → liste → détail → retour",
+      "practice": "Tracez le parcours catalogue, détail, retour, bibliothèque.",
+      "solution": "Le retour restaure la liste et son filtre. Le changement d’onglet mène à la bibliothèque sans perdre les destinations principales.",
+      "challenge": "Un détail est ouvert depuis une notification. Proposez le comportement du retour.",
+      "challengeSolution": "Prévoyez une destination principale cohérente lorsque la pile ne contient pas de liste précédente.",
+      "questions": [
+        {
+          "prompt": "Quel mécanisme convient à un détail ?",
+          "options": [
+            "Une pile",
+            "Un onglet pour chaque résultat",
+            "Une image statique"
+          ],
+          "correct": 0,
+          "explanation": "La pile représente l’aller et le retour."
+        },
+        {
+          "prompt": "Que devrait préserver le retour à une liste ?",
+          "options": [
+            "Seulement la couleur",
+            "Toujours le premier écran",
+            "Le contexte de consultation"
+          ],
+          "correct": 2,
+          "explanation": "Conserver filtre et position facilite la reprise."
+        }
+      ],
+      "pitfall": "Créer un onglet pour chaque objet encombre la navigation.",
+      "summary": "Choisissez la structure selon la profondeur des destinations.",
+      "video": {
+        "id": "Kd02qR_LyA0",
+        "title": "WWDC22: Explore navigation design for iOS | Apple",
+        "author": "Apple Developer",
+        "url": "https://www.youtube.com/watch?v=Kd02qR_LyA0"
+      }
+    }
+  },
+  "8-4": {
+    "title": "État dans React Native",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les composants React et les événements.",
+      "objective": "Gérer une valeur locale et partager un état utile.",
+      "introduction": "Un composant conserve son état avec useState. Une mise à jour déclenche un nouveau rendu. Lorsque plusieurs composants partagent une valeur, leur parent peut la conserver. Un contexte transmet une valeur à une partie de l’arbre lorsque cela simplifie les échanges.",
+      "theory": "Une valeur dérivée, comme le nombre de favoris, se calcule depuis la liste plutôt que d’être stockée séparément. Les mises à jour fonctionnelles sont utiles si la prochaine valeur dépend de la précédente. Le contexte doit rester limité aux composants qui partagent réellement cette donnée.",
+      "example": "Un compteur de favoris est affiché dans l’en-tête et modifié dans une fiche. Le parent conserve la liste des favoris et transmet une action de modification.",
+      "code": "",
+      "diagram": "action → mise à jour de liste → rendu du compteur",
+      "practice": "Décrivez les propriétés d’une fiche qui permet d’ajouter ou retirer un favori.",
+      "solution": "Transmettez isFavorite et onToggle. Le parent calcule la valeur depuis sa liste et met celle-ci à jour.",
+      "challenge": "Ajoutez puis retirez deux favoris et indiquez le compteur attendu.",
+      "challengeSolution": "Calculez le nombre depuis la liste après chaque action, sans maintenir un compteur indépendant.",
+      "questions": [
+        {
+          "prompt": "Que fait le setter de useState ?",
+          "options": [
+            "Il modifie le fichier source",
+            "Il ferme l’application",
+            "Il demande une mise à jour du rendu"
+          ],
+          "correct": 2,
+          "explanation": "React programme un nouveau rendu."
+        },
+        {
+          "prompt": "Où placer un état partagé ?",
+          "options": [
+            "Dans le titre de l’écran",
+            "Dans un parent commun adapté",
+            "Dans deux copies indépendantes obligatoires"
+          ],
+          "correct": 1,
+          "explanation": "Une source commune évite les divergences."
+        }
+      ],
+      "pitfall": "Ne modifiez pas directement un tableau d’état.",
+      "summary": "Un état bien placé maintient les écrans cohérents.",
+      "video": {
+        "id": "g68InzYKXN0",
+        "title": "Managing State in React Native w/ Context & Hooks",
+        "author": "The Flutter Factory",
+        "url": "https://www.youtube.com/watch?v=g68InzYKXN0"
+      }
+    }
+  },
+  "8-5": {
+    "title": "Persistance locale mobile",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les objets et la sérialisation JSON.",
+      "objective": "Enregistrer une préférence et gérer son absence au démarrage.",
+      "introduction": "La persistance locale conserve des données sur l’appareil entre exécutions. Un stockage clé-valeur convient à de petites préférences. Les opérations peuvent être asynchrones. Une valeur JSON doit être décodée et validée avant son utilisation.",
+      "theory": "Une lecture asynchrone peut se terminer après le premier rendu. Affichez un état de chargement si nécessaire. Validez la forme des données décodées et prévoyez une valeur par défaut. Les données locales peuvent disparaître avec la désinstallation ou l’effacement de l’application.",
+      "example": "Une application mémorise le thème choisi sous la clé theme. Au démarrage, elle utilise une valeur par défaut si la clé est absente.",
+      "code": "",
+      "diagram": "démarrage → lecture → décodage → état initial",
+      "practice": "Décrivez la lecture et l’écriture d’une liste de favoris locale.",
+      "solution": "Sérialisez la liste en JSON, écrivez-la puis relisez-la au démarrage. Traitez une valeur absente ou invalide par une liste vide.",
+      "challenge": "Un thème enregistré contient une valeur inconnue. Quel comportement prévoir ?",
+      "challengeSolution": "Utilisez le thème par défaut et proposez de choisir une valeur reconnue.",
+      "questions": [
+        {
+          "prompt": "Quand lire le stockage ?",
+          "options": [
+            "Jamais après fermeture",
+            "Au chargement de l’état concerné",
+            "Uniquement avant installation"
+          ],
+          "correct": 1,
+          "explanation": "La lecture restaure la préférence."
+        },
+        {
+          "prompt": "Que faire si le JSON est invalide ?",
+          "options": [
+            "Utiliser un repli et signaler le problème",
+            "Supposer une liste valide",
+            "Bloquer tout démarrage"
+          ],
+          "correct": 0,
+          "explanation": "La validation évite de propager une valeur inattendue."
+        }
+      ],
+      "pitfall": "Le stockage local ne synchronise pas automatiquement plusieurs appareils.",
+      "summary": "La persistance restaure un état après redémarrage.",
+      "video": {
+        "id": "uCbHxLA9t9E",
+        "title": "Keeping it local: Managing a Flutter app's data",
+        "author": "Flutter",
+        "url": "https://www.youtube.com/watch?v=uCbHxLA9t9E"
+      }
+    }
+  },
+  "9-1": {
+    "title": "Segmentation et positionnement",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le concept de marché.",
+      "objective": "Définir un segment, une cible et une proposition de positionnement.",
+      "introduction": "La segmentation regroupe des clients selon des besoins ou comportements pertinents. Le ciblage sélectionne les segments que l’offre peut servir. Le positionnement décrit la place recherchée dans l’esprit du public face aux alternatives. Une hypothèse doit être confrontée à des observations.",
+      "theory": "Une segmentation utile repose sur des différences liées à la décision. Décrivez besoins, contraintes et canaux de chaque groupe. Le positionnement doit être crédible au regard des capacités de l’offre. Testez la compréhension du message auprès du public visé.",
+      "example": "Une école distingue débutants en reconversion et professionnels en perfectionnement. Leurs attentes de rythme et de profondeur peuvent différer.",
+      "code": "",
+      "diagram": "marché → segments → cible → positionnement",
+      "practice": "Proposez une cible pour un cours du soir et formulez son positionnement.",
+      "solution": "Décrivez un public disponible après le travail, son besoin et la valeur du format. Vérifiez l’hypothèse par des entretiens.",
+      "challenge": "Une formation offre des séances courtes le soir. Formulez un message ciblé.",
+      "challengeSolution": "Décrivez la possibilité de progresser après le travail et vérifiez que ce bénéfice est important pour le public.",
+      "questions": [
+        {
+          "prompt": "Que désigne une cible ?",
+          "options": [
+            "Tous les clients sans distinction",
+            "Le budget seul",
+            "Le segment choisi"
+          ],
+          "correct": 2,
+          "explanation": "Le ciblage sélectionne un public prioritaire."
+        },
+        {
+          "prompt": "Que doit expliquer le positionnement ?",
+          "options": [
+            "La couleur du logo seulement",
+            "La différence utile de l’offre",
+            "Le nombre de pages du site"
+          ],
+          "correct": 1,
+          "explanation": "La proposition se compare aux alternatives."
+        }
+      ],
+      "pitfall": "Un segment trop large masque des besoins différents.",
+      "summary": "Reliez les besoins observés à une offre adaptée.",
+      "video": {
+        "id": "Vu5i4_bGJto",
+        "title": "Segmentation, Targeting and Positioning | Marketing | Tashfeen F. Saeed",
+        "author": "10 Minute School",
+        "url": "https://www.youtube.com/watch?v=Vu5i4_bGJto"
+      }
+    }
+  },
+  "9-2": {
+    "title": "Stratégie de contenu",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le public cible et ses besoins.",
+      "objective": "Construire un calendrier de contenu lié à un objectif.",
+      "introduction": "Une stratégie de contenu définit public, intention et formats. Un sujet répond à une question réelle du lecteur. Le parcours peut aller de la découverte à une comparaison puis à une décision. Un calendrier précise responsable, date et mesure de résultat.",
+      "theory": "Un contenu peut répondre à une question avant l’achat ou accompagner un utilisateur après sa décision. Définissez l’action attendue et la mesure associée. Réutiliser une idée dans plusieurs formats demande d’adapter sa profondeur au contexte de lecture.",
+      "example": "Une école publie un guide sur le choix d’un cours et une démonstration de leçon. Le guide répond aux questions initiales et la démonstration aide à évaluer l’offre.",
+      "code": "",
+      "diagram": "question → contenu → action → mesure",
+      "practice": "Préparez trois contenus pour un cours de photographie.",
+      "solution": "Proposez un guide de l’exposition, une démonstration et une fiche de programme. Associez à chacun un objectif et une mesure.",
+      "challenge": "Un guide reçoit des visites mais peu de demandes. Que vérifier ?",
+      "challengeSolution": "Examinez l’intention des visiteurs, la clarté du passage vers l’offre et la mesure des demandes avant de modifier le contenu.",
+      "questions": [
+        {
+          "prompt": "Quel contenu aide à comparer une offre ?",
+          "options": [
+            "Une page vide",
+            "Une présentation détaillée du programme",
+            "Un slogan sans information"
+          ],
+          "correct": 1,
+          "explanation": "Le lecteur peut vérifier l’adéquation à son besoin."
+        },
+        {
+          "prompt": "Que contient un calendrier éditorial ?",
+          "options": [
+            "Dates et responsabilités",
+            "Seulement des couleurs",
+            "Uniquement le logo"
+          ],
+          "correct": 0,
+          "explanation": "Il organise la production et la publication."
+        }
+      ],
+      "pitfall": "Publier souvent sans objectif rend l’évaluation difficile.",
+      "summary": "Le contenu répond à une question à une étape du parcours.",
+      "video": {
+        "id": "DSOfPEyeMNg",
+        "title": "How to Create a Content Marketing Strategy",
+        "author": "HubSpot Marketing",
+        "url": "https://www.youtube.com/watch?v=DSOfPEyeMNg"
+      }
+    }
+  },
+  "9-3": {
+    "title": "Référencement naturel",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Comprendre les pages et les liens web.",
+      "objective": "Relier intention de recherche et contenu utile.",
+      "introduction": "Le référencement naturel vise à rendre un contenu trouvable dans les moteurs de recherche. Une requête exprime une intention informationnelle, navigationnelle ou transactionnelle. Un titre descriptif et une structure claire aident à comprendre la page. Les résultats évoluent et aucun rang précis n’est garanti.",
+      "theory": "Une page claire organise un sujet avec un titre et des sections descriptives. Des liens internes aident les lecteurs à découvrir des ressources liées. Vérifiez que chaque page apporte une réponse distincte. Les résultats dépendent de nombreux facteurs et peuvent varier dans le temps.",
+      "example": "Une page de cours répond à « apprendre Python débutant » avec programme, prérequis et exemples. Le titre décrit ce contenu sans répétition artificielle.",
+      "code": "",
+      "diagram": "requête → intention → page pertinente → lecture",
+      "practice": "Rédigez un titre et un plan pour une page de cours de photographie.",
+      "solution": "Indiquez le sujet et le niveau dans le titre, puis objectifs, programme et exemples. Vérifiez que le contenu répond à la requête.",
+      "challenge": "Deux pages répondent à la même question avec le même contenu. Que proposer ?",
+      "challengeSolution": "Clarifiez leurs rôles ou réunissez les contenus utiles dans une page cohérente.",
+      "questions": [
+        {
+          "prompt": "Que doit refléter le titre ?",
+          "options": [
+            "Le contenu de la page",
+            "Une liste répétée de mots",
+            "Une promesse de rang garanti"
+          ],
+          "correct": 0,
+          "explanation": "Un titre descriptif aide le lecteur."
+        },
+        {
+          "prompt": "Une intention informationnelle cherche quoi ?",
+          "options": [
+            "Toujours un achat immédiat",
+            "Une adresse précise uniquement",
+            "Une explication"
+          ],
+          "correct": 2,
+          "explanation": "Le lecteur souhaite comprendre un sujet."
+        }
+      ],
+      "pitfall": "La répétition artificielle de mots nuit à la lisibilité.",
+      "summary": "Un contenu utile et bien structuré répond à une intention.",
+      "video": {
+        "id": "DvwS7cV9GmQ",
+        "title": "SEO For Beginners: A Basic Search Engine Optimization Tutorial for Higher Google Rankings",
+        "author": "Ahrefs",
+        "url": "https://www.youtube.com/watch?v=DvwS7cV9GmQ"
+      }
+    }
+  },
+  "9-4": {
+    "title": "Mesure des conversions",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître pourcentages et objectifs marketing.",
+      "objective": "Calculer un taux de conversion avec un dénominateur explicite.",
+      "introduction": "Une conversion est une action définie comme objectif, par exemple une inscription. Le taux rapporte les conversions à une population définie, souvent les visites éligibles. Le nombre de visites et la période doivent être comparables. Une variation peut refléter un changement de public.",
+      "theory": "Un indicateur doit correspondre à une décision. Distinguez visites, personnes et actions lorsque vous calculez un taux. Les comparaisons nécessitent des périodes et règles de mesure cohérentes. Un changement de canal peut modifier la composition du public observé.",
+      "example": "Sur 400 visites éligibles, 24 inscriptions donnent 6 %. Comparez ce taux à une période de même définition.",
+      "code": "",
+      "diagram": "visites éligibles → inscriptions → taux",
+      "practice": "Calculez le taux pour 45 inscriptions sur 900 visites et expliquez son sens.",
+      "solution": "45/900 = 0,05, soit 5 %. Précisez la période et la définition d’une visite.",
+      "challenge": "Une campagne passe de 20/400 à 30/750 inscriptions. Comparez les taux.",
+      "challengeSolution": "Le premier taux vaut 5 %, le second 4 %. Les inscriptions augmentent tandis que le taux diminue.",
+      "questions": [
+        {
+          "prompt": "Quel est le dénominateur de cet exemple ?",
+          "options": [
+            "Les inscriptions seules",
+            "Le budget",
+            "Les visites éligibles"
+          ],
+          "correct": 2,
+          "explanation": "Le taux dépend de la population choisie."
+        },
+        {
+          "prompt": "Deux taux sont-ils comparables si leurs définitions changent ?",
+          "options": [
+            "Seulement si arrondis",
+            "Pas directement",
+            "Toujours"
+          ],
+          "correct": 1,
+          "explanation": "Les populations et actions doivent être cohérentes."
+        }
+      ],
+      "pitfall": "Une hausse de trafic peut augmenter les conversions sans améliorer le taux.",
+      "summary": "Mesurez une action avec une population et une période explicites.",
+      "video": {
+        "id": "XmTt4iGY7Ok",
+        "title": "Digital Marketing Analytics Full Course 2026 | Measure & Optimize Campaigns | Simplilearn",
+        "author": "Simplilearn",
+        "url": "https://www.youtube.com/watch?v=XmTt4iGY7Ok"
+      }
+    }
+  },
+  "9-5": {
+    "title": "Attribution des campagnes",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Comprendre les étapes d’un parcours client.",
+      "objective": "Distinguer mesure et attribution d’une conversion.",
+      "introduction": "La mesure compte les événements observés. L’attribution répartit un crédit entre les points de contact selon une règle. Le modèle du dernier contact attribue le crédit au dernier événement admissible. D’autres règles répartissent le crédit et peuvent changer la lecture des résultats.",
+      "theory": "Les parcours comportent parfois plusieurs contacts avant une conversion. Une fenêtre temporelle détermine quels contacts peuvent recevoir du crédit. Comparez plusieurs règles sur le même ensemble de parcours. Une expérimentation distincte serait nécessaire pour estimer un effet causal.",
+      "example": "Un étudiant découvre un cours par une newsletter puis revient par une recherche. Le dernier contact crédite la recherche alors qu’un partage crédite les deux.",
+      "code": "",
+      "diagram": "contacts → règle de crédit → rapport",
+      "practice": "Comparez le crédit de deux canaux pour une conversion avec partage égal et dernier contact.",
+      "solution": "Le partage donne 0,5 à chacun. Le dernier contact donne 1 au second canal et 0 au premier.",
+      "challenge": "Trois contacts reçoivent un partage égal. Quel crédit reçoit chacun ?",
+      "challengeSolution": "Chaque contact reçoit un tiers de conversion. Vérifiez que la somme des crédits vaut une conversion.",
+      "questions": [
+        {
+          "prompt": "L’attribution démontre-t-elle une causalité ?",
+          "options": [
+            "Seulement avec deux canaux",
+            "Non, elle applique une règle",
+            "Oui automatiquement"
+          ],
+          "correct": 1,
+          "explanation": "Une règle de crédit ne mesure pas l’effet causal."
+        },
+        {
+          "prompt": "Que faut-il préciser avec un résultat ?",
+          "options": [
+            "Le modèle et la fenêtre temporelle",
+            "Seulement une couleur",
+            "Le nombre de titres"
+          ],
+          "correct": 0,
+          "explanation": "Ces choix influencent les contacts admissibles."
+        }
+      ],
+      "pitfall": "Ne comparez pas des crédits calculés avec des modèles différents.",
+      "summary": "Documentez les règles qui produisent les crédits.",
+      "video": {
+        "id": "R8m1IjTwUo8",
+        "title": "Measurement vs. Attribution in Digital Marketing (EXPLAINED)",
+        "author": "Zaryn @ Market & Hustle",
+        "url": "https://www.youtube.com/watch?v=R8m1IjTwUo8"
+      }
+    }
+  },
+  "10-1": {
+    "title": "Triangle de l’exposition",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le fonctionnement général d’un appareil photo.",
+      "objective": "Relier ouverture, durée et sensibilité à l’exposition.",
+      "introduction": "L’ouverture règle la taille du passage lumineux. La vitesse d’obturation règle la durée d’exposition. La sensibilité ISO influence le rendu du signal et le bruit. Modifier un réglage peut demander une compensation selon l’effet recherché.",
+      "theory": "Un diaphragme d’un cran correspond à un doublement ou une division par deux de la lumière selon le sens. La durée agit sur la quantité collectée. L’ISO ne change pas la lumière reçue par le capteur. Examinez ensemble luminosité finale, mouvement et profondeur de champ.",
+      "example": "Passer de 1/100 à 1/200 seconde divise la durée par deux. Une ouverture plus grande d’un diaphragme peut compenser la lumière reçue.",
+      "code": "",
+      "diagram": "ouverture + durée → lumière reçue → rendu avec ISO",
+      "practice": "Comparez 1/60 et 1/120 seconde à ouverture et ISO identiques.",
+      "solution": "La seconde durée reçoit deux fois moins de lumière. Pour compenser, ouvrez d’un diaphragme ou adaptez un autre réglage pertinent.",
+      "challenge": "Passez de f/4 à f/5,6 à durée constante. Quel ajustement compense ?",
+      "challengeSolution": "L’ouverture reçoit environ moitié moins de lumière. Doubler la durée peut compenser si le mouvement le permet.",
+      "questions": [
+        {
+          "prompt": "Quel réglage contrôle la durée ?",
+          "options": [
+            "La focale seule",
+            "Le cadrage",
+            "La vitesse d’obturation"
+          ],
+          "correct": 2,
+          "explanation": "L’obturateur détermine le temps de collecte."
+        },
+        {
+          "prompt": "Que peut augmenter une sensibilité élevée ?",
+          "options": [
+            "La focale physique",
+            "Le bruit apparent",
+            "La taille du capteur"
+          ],
+          "correct": 1,
+          "explanation": "Le rendu du signal peut devenir plus bruité."
+        }
+      ],
+      "pitfall": "Une exposition correcte dépend aussi du sujet et de l’intention.",
+      "summary": "Les trois réglages influencent le rendu de façons différentes.",
+      "video": {
+        "id": "_krYKDYURQ4",
+        "title": "Photography Basics (Part 1): The Exposure Triangle Explained 📸",
+        "author": "Forest Chaput de Saintonge",
+        "url": "https://www.youtube.com/watch?v=_krYKDYURQ4"
+      }
+    }
+  },
+  "10-2": {
+    "title": "Ouverture et profondeur de champ",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le triangle de l’exposition.",
+      "objective": "Prédire l’effet de l’ouverture sur la zone de netteté.",
+      "introduction": "La profondeur de champ désigne la zone paraissant suffisamment nette. À distance et focale constantes, une grande ouverture réduit généralement cette zone. Une petite ouverture augmente la profondeur de champ, avec une limite possible liée à la diffraction.",
+      "theory": "La mise au point fixe un plan de netteté. La profondeur de champ dépend aussi de la distance au sujet, de la focale et du critère de netteté retenu. À cadrage comparable, les changements de distance peuvent modifier le résultat. Comparez des essais contrôlés.",
+      "example": "Un portrait à f/2 peut isoler le visage. Une scène de paysage à f/8 peut garder davantage de plans lisibles.",
+      "code": "",
+      "diagram": "appareil → plan net → zone acceptable",
+      "practice": "Comparez f/2 et f/8 pour un sujet à même distance et même focale.",
+      "solution": "À f/2 la zone nette est généralement plus courte. À f/8 elle s’étend davantage. Ajustez la durée ou l’ISO si nécessaire.",
+      "challenge": "Pour isoler un sujet devant un fond, quels paramètres observer ?",
+      "challengeSolution": "Essayez une grande ouverture et éloignez le fond du sujet, puis comparez la netteté apparente.",
+      "questions": [
+        {
+          "prompt": "Quel nombre f correspond à la plus grande ouverture ?",
+          "options": [
+            "f/16",
+            "f/2",
+            "f/8"
+          ],
+          "correct": 1,
+          "explanation": "Le nombre f diminue lorsque l’ouverture relative augmente."
+        },
+        {
+          "prompt": "La distance au sujet influence-t-elle la profondeur de champ ?",
+          "options": [
+            "Oui",
+            "Non jamais",
+            "Seulement la couleur change"
+          ],
+          "correct": 0,
+          "explanation": "À proximité la profondeur de champ tend à diminuer."
+        }
+      ],
+      "pitfall": "Ne comparez pas deux images sans tenir compte de la focale et de la distance.",
+      "summary": "La netteté dépend de l’ouverture et de la géométrie de prise de vue.",
+      "video": {
+        "id": "EdxKl5np9KE",
+        "title": "Aperture & Depth of Field made EASY - Photography Course 5/10",
+        "author": "Chris Bray Photography",
+        "url": "https://www.youtube.com/watch?v=EdxKl5np9KE"
+      }
+    }
+  },
+  "10-3": {
+    "title": "Vitesse et mouvement",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Comprendre l’exposition.",
+      "objective": "Choisir une durée selon le mouvement à figer ou à montrer.",
+      "introduction": "Le flou de mouvement résulte du déplacement de l’image pendant l’exposition. Une durée courte peut figer un geste. Une durée longue peut rendre le mouvement visible. Le déplacement de l’appareil et celui du sujet produisent des effets distincts.",
+      "theory": "Une durée longue enregistre plusieurs positions du sujet sur la même image. Un trépied réduit le bougé de l’appareil mais ne fige pas le sujet. Le filé suit le mouvement pour conserver une partie du sujet relativement nette. Ajustez l’exposition après chaque changement.",
+      "example": "Une roue photographiée à 1/1000 seconde peut montrer ses rayons. À 1/15 seconde elle peut laisser une traînée.",
+      "code": "",
+      "diagram": "mouvement pendant exposition → trace ou netteté",
+      "practice": "Proposez deux prises de vue d’un coureur, une nette et une avec filé.",
+      "solution": "Essayez une durée courte pour figer et une durée plus longue en suivant le coureur pour le filé. Comparez les résultats.",
+      "challenge": "Photographiez de l’eau à deux durées et comparez les textures.",
+      "challengeSolution": "Une durée courte peut figer les gouttes, une durée longue peut lisser le mouvement.",
+      "questions": [
+        {
+          "prompt": "Quelle durée est la plus courte ?",
+          "options": [
+            "1/1000 s",
+            "1/30 s",
+            "1 s"
+          ],
+          "correct": 0,
+          "explanation": "Le dénominateur plus grand donne une fraction plus petite."
+        },
+        {
+          "prompt": "Un filé demande souvent quel mouvement ?",
+          "options": [
+            "Immobiliser le cadre dans tous les cas",
+            "Changer seulement le format",
+            "Suivre le sujet"
+          ],
+          "correct": 2,
+          "explanation": "Le suivi peut réduire le déplacement apparent du sujet."
+        }
+      ],
+      "pitfall": "Une durée courte ne garantit pas la netteté si la mise au point est incorrecte.",
+      "summary": "La durée traduit le mouvement selon l’intention.",
+      "video": {
+        "id": "10lKVagFwaw",
+        "title": "Shutter Speed & Movement made EASY - Photography Course 6/10",
+        "author": "Chris Bray Photography",
+        "url": "https://www.youtube.com/watch?v=10lKVagFwaw"
+      }
+    }
+  },
+  "10-4": {
+    "title": "Composition et tiers",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le cadrage photographique.",
+      "objective": "Utiliser la grille des tiers et justifier un cadrage.",
+      "introduction": "La composition organise les éléments dans le cadre. La règle des tiers partage l’image en trois bandes horizontales et verticales. Placer un élément près d’une intersection peut guider le regard. Les lignes et espaces négatifs participent aussi à la lecture.",
+      "theory": "La composition combine poids visuel, direction et espace libre. Un élément contrasté attire souvent l’attention. Les lignes peuvent guider le regard vers un sujet. La grille des tiers fournit un point de départ que vous pouvez abandonner si une autre organisation sert mieux l’intention.",
+      "example": "Pour un paysage, placer l’horizon sur le tiers supérieur donne davantage de place au premier plan. Le choix dépend du sujet important.",
+      "code": "",
+      "diagram": "éléments → relations → parcours du regard",
+      "practice": "Dessinez deux cadrages d’un arbre, centré puis décalé sur un tiers.",
+      "solution": "Comparez l’équilibre et la place du fond. Justifiez le choix selon le message recherché.",
+      "challenge": "Cadrez un portrait avec espace devant le regard. Comparez avec un cadrage centré.",
+      "challengeSolution": "Décrivez l’effet de l’espace libre et choisissez le cadrage selon le sens recherché.",
+      "questions": [
+        {
+          "prompt": "Combien de zones principales forme la grille ?",
+          "options": [
+            "Trois seulement",
+            "Deux",
+            "Neuf"
+          ],
+          "correct": 2,
+          "explanation": "Trois lignes de trois zones donnent neuf rectangles."
+        },
+        {
+          "prompt": "La règle des tiers est-elle obligatoire ?",
+          "options": [
+            "Seulement en portrait",
+            "Non, c’est une aide",
+            "Oui pour toute image"
+          ],
+          "correct": 1,
+          "explanation": "Une composition centrée peut être intentionnelle."
+        }
+      ],
+      "pitfall": "Un arrière-plan chargé peut détourner l’attention du sujet.",
+      "summary": "Le cadrage dirige l’attention par la position et les relations.",
+      "video": {
+        "id": "55d_n_zpSXo",
+        "title": "Photography Composition :: Rule of Thirds",
+        "author": "The Art of Photography",
+        "url": "https://www.youtube.com/watch?v=55d_n_zpSXo"
+      }
+    }
+  },
+  "10-5": {
+    "title": "Direction de la lumière",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les réglages de prise de vue.",
+      "objective": "Observer direction, dureté et contraste de la lumière.",
+      "introduction": "La direction décrit l’angle d’arrivée de la lumière sur le sujet. Une source apparente grande produit généralement des ombres plus douces. Une lumière latérale révèle le relief. Le contraste dépend aussi de la lumière ambiante et du remplissage.",
+      "theory": "La taille apparente de la source dépend de sa taille physique et de sa distance. Une petite source éloignée produit souvent des ombres nettes. Une lumière de remplissage réduit le contraste des ombres. Observez les reflets et la texture avant de déplacer la source.",
+      "example": "Un portrait éclairé par une fenêtre latérale montre un côté plus clair. Un réflecteur peut éclaircir l’ombre opposée.",
+      "code": "",
+      "diagram": "source → sujet → ombres et reflets",
+      "practice": "Comparez un portrait face à une fenêtre puis tourné de 45 degrés.",
+      "solution": "Observez le volume du visage et la forme des ombres. Gardez le cadrage constant pour isoler l’effet de direction.",
+      "challenge": "Comparez une lampe proche diffusée et une lampe ponctuelle.",
+      "challengeSolution": "La première produit généralement des transitions plus douces. Gardez la direction comparable pour isoler l’effet.",
+      "questions": [
+        {
+          "prompt": "Une grande source proche produit généralement quelles ombres ?",
+          "options": [
+            "Aucune ombre",
+            "Plus douces",
+            "Toujours plus noires"
+          ],
+          "correct": 1,
+          "explanation": "Sa taille apparente influence la douceur."
+        },
+        {
+          "prompt": "Quel effet donne une lumière latérale ?",
+          "options": [
+            "Elle révèle le relief",
+            "Elle supprime tout contraste",
+            "Elle change la focale"
+          ],
+          "correct": 0,
+          "explanation": "Les différences de luminance décrivent les volumes."
+        }
+      ],
+      "pitfall": "Ne confondez pas direction et intensité lumineuse.",
+      "summary": "Analysez les ombres pour comprendre la lumière.",
+      "video": {
+        "id": "AXjx4sFtVxI",
+        "title": "How To Analyze Light In Photos: Portrait Photography!",
+        "author": "PHLEARN",
+        "url": "https://www.youtube.com/watch?v=AXjx4sFtVxI"
+      }
+    }
+  },
+  "11-1": {
+    "title": "Proposition de valeur",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître le principe d’un client et d’une offre.",
+      "objective": "Formuler une proposition de valeur pour un segment précis.",
+      "introduction": "Une proposition de valeur relie une offre à un besoin. Le canevas de proposition distingue tâches du client, difficultés et gains attendus. Les produits et services répondent à certaines difficultés. L’adéquation reste une hypothèse tant qu’elle n’est pas confrontée au terrain.",
+      "theory": "Une proposition de valeur s’appuie sur les tâches que le client cherche à accomplir. Les difficultés peuvent être liées au temps, au coût ou à la compréhension. Identifiez les bénéfices prioritaires puis testez si le public les reconnaît dans une offre concrète.",
+      "example": "Un atelier du soir aide des salariés à acquérir une compétence sans interrompre leur emploi. Le format répond à une contrainte horaire identifiée.",
+      "code": "",
+      "diagram": "tâches du client → difficultés → bénéfices → offre",
+      "practice": "Décrivez la proposition d’un service de livraison de livres pour étudiants.",
+      "solution": "Identifiez le besoin de disponibilité, la difficulté de déplacement et le gain attendu. Précisez comment vous vérifierez leur importance.",
+      "challenge": "Comparez une offre rapide et une offre approfondie pour deux publics.",
+      "challengeSolution": "Précisez le besoin prioritaire de chaque public et le compromis accepté entre temps et profondeur.",
+      "questions": [
+        {
+          "prompt": "Que décrit une proposition de valeur ?",
+          "options": [
+            "Un bénéfice financier garanti",
+            "Une liste de couleurs",
+            "Un bénéfice pour un public"
+          ],
+          "correct": 2,
+          "explanation": "Elle relie un problème à une offre."
+        },
+        {
+          "prompt": "Que faut-il tester ?",
+          "options": [
+            "Uniquement le logo",
+            "Les besoins et l’adéquation de l’offre",
+            "Seulement le nom"
+          ],
+          "correct": 1,
+          "explanation": "Une hypothèse de valeur demande des observations."
+        }
+      ],
+      "pitfall": "Une idée séduisante pour son auteur peut ne pas répondre au besoin.",
+      "summary": "Reliez une offre à une tâche concrète et vérifiable.",
+      "video": {
+        "id": "ReM1uqmVfP0",
+        "title": "Strategyzer's Value Proposition Canvas Explained",
+        "author": "Strategyzer",
+        "url": "https://www.youtube.com/watch?v=ReM1uqmVfP0"
+      }
+    }
+  },
+  "11-2": {
+    "title": "Recherche de marché",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître la proposition de valeur.",
+      "objective": "Préparer une enquête et analyser des observations.",
+      "introduction": "La recherche de marché rassemble des informations sur clients et alternatives. Les données secondaires existent déjà, les données primaires sont recueillies pour la question. Les entretiens explorent les comportements. Un échantillon limité ne représente pas automatiquement tout un marché.",
+      "theory": "Définissez la question avant de choisir la méthode de recherche. Un entretien éclaire les raisons d’un comportement. Un questionnaire peut estimer la fréquence d’une réponse dans un échantillon défini. Comparez les résultats aux limites du recrutement et du contexte.",
+      "example": "Une équipe compare les horaires de cours concurrents puis interroge des personnes sur leurs contraintes. Les sources répondent à des questions différentes.",
+      "code": "",
+      "diagram": "question → source → observations → décision",
+      "practice": "Préparez une enquête sur la demande de cours du samedi.",
+      "solution": "Consultez les offres existantes puis demandez aux participants comment ils organisent leur formation. Notez les limites de l’échantillon.",
+      "challenge": "Dix personnes intéressées répondent à une enquête. Peut-on estimer la demande nationale ?",
+      "challengeSolution": "Le recrutement favorise les personnes intéressées. Il ne permet pas une estimation représentative sans méthode adaptée.",
+      "questions": [
+        {
+          "prompt": "Une statistique publiée est quelle source ?",
+          "options": [
+            "Une expérience contrôlée",
+            "Secondaire",
+            "Primaire par définition"
+          ],
+          "correct": 1,
+          "explanation": "Elle a été collectée auparavant."
+        },
+        {
+          "prompt": "Pourquoi interroger des non-clients ?",
+          "options": [
+            "Pour comprendre les obstacles d’adoption",
+            "Pour garantir les ventes",
+            "Pour remplacer toute mesure"
+          ],
+          "correct": 0,
+          "explanation": "Ils peuvent révéler des besoins non satisfaits."
+        }
+      ],
+      "pitfall": "Évitez les questions qui suggèrent la réponse attendue.",
+      "summary": "Croisez les sources et explicitez leurs limites.",
+      "video": {
+        "id": "_M6fG-_Lybc",
+        "title": "Customer Discovery Basics",
+        "author": "Center for Entrepreneurship",
+        "url": "https://www.youtube.com/watch?v=_M6fG-_Lybc"
+      }
+    }
+  },
+  "11-3": {
+    "title": "Modèle économique",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître coûts et recettes.",
+      "objective": "Relier revenus, coûts et marge unitaire.",
+      "introduction": "Un modèle économique décrit création, distribution et capture de valeur. Les revenus proviennent de ventes ou abonnements. La marge contributive unitaire correspond au prix moins les coûts variables unitaires. Les coûts fixes restent à couvrir sur la période.",
+      "theory": "Le modèle doit préciser qui paie, pour quoi et à quelle fréquence. Une recette récurrente dépend du maintien des abonnements. La contribution unitaire aide à déterminer le volume nécessaire pour couvrir les coûts fixes. Vérifiez que les coûts variables incluent les dépenses liées à chaque vente.",
+      "example": "Un cours vendu 50 avec un coût variable de 20 contribue 30 à la couverture des coûts fixes. Le volume influence le résultat total.",
+      "code": "",
+      "diagram": "prix − coût variable → contribution → couverture des coûts fixes",
+      "practice": "Calculez la contribution de 80 ventes à 25 avec un coût variable de 10.",
+      "solution": "La contribution unitaire est 15 et la contribution totale 1200. Soustrayez ensuite les coûts fixes pour obtenir un résultat simplifié.",
+      "challenge": "Un abonnement rapporte 12 par mois avec 5 de coût variable. Calculez la contribution.",
+      "challengeSolution": "La contribution mensuelle vaut 7 par abonnement avant coûts fixes.",
+      "questions": [
+        {
+          "prompt": "Quel calcul donne la contribution unitaire ?",
+          "options": [
+            "Prix moins coût variable unitaire",
+            "Prix plus coût fixe",
+            "Recette totale seule"
+          ],
+          "correct": 0,
+          "explanation": "La contribution couvre les coûts fixes puis le résultat."
+        },
+        {
+          "prompt": "Le chiffre d’affaires est-il le bénéfice ?",
+          "options": [
+            "Oui toujours",
+            "Seulement sans ventes",
+            "Non, les coûts restent à déduire"
+          ],
+          "correct": 2,
+          "explanation": "Les recettes ne représentent pas les coûts."
+        }
+      ],
+      "pitfall": "Ne mélangez pas coûts fixes et variables dans le calcul unitaire.",
+      "summary": "Analysez prix, volume et coûts sur une même période.",
+      "video": {
+        "id": "pnKqFIEQxMc",
+        "title": "Business Model Canvas Revenue Streams and Pricing",
+        "author": "StartupSOS",
+        "url": "https://www.youtube.com/watch?v=pnKqFIEQxMc"
+      }
+    }
+  },
+  "11-4": {
+    "title": "Plan financier et trésorerie",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître revenus, dépenses et marges.",
+      "objective": "Construire un prévisionnel de trésorerie et calculer un seuil.",
+      "introduction": "La trésorerie suit les encaissements et décaissements à leurs dates. Un résultat comptable peut différer du solde disponible. Le seuil simplifié couvre les coûts fixes par la marge contributive. Divisez les coûts fixes par la contribution unitaire positive.",
+      "theory": "Un budget de trésorerie part du solde initial puis ajoute les encaissements et retranche les décaissements. Une vente facturée à trente jours peut être encaissée le mois suivant. Construisez plusieurs scénarios de volume et repérez les périodes de solde négatif.",
+      "example": "Avec 3000 de coûts fixes et 30 de contribution, le seuil est 100 ventes. Un paiement tardif peut créer un manque de trésorerie avant ce seuil.",
+      "code": "",
+      "diagram": "solde initial + entrées − sorties → solde final",
+      "practice": "Calculez le seuil pour 4800 de coûts fixes et 40 de contribution.",
+      "solution": "4800/40 = 120 ventes. Construisez ensuite un calendrier des paiements pour contrôler le solde mensuel.",
+      "challenge": "Avec 1000 au départ, 800 encaissés et 1200 décaissés, calculez le solde.",
+      "challengeSolution": "Le solde final vaut 600. Vérifiez ensuite les échéances de la période suivante.",
+      "questions": [
+        {
+          "prompt": "Que mesure la trésorerie ?",
+          "options": [
+            "Seulement les commandes",
+            "Le nombre de clients",
+            "Les flux monétaires disponibles"
+          ],
+          "correct": 2,
+          "explanation": "Les dates de paiement déterminent les flux."
+        },
+        {
+          "prompt": "Quand le seuil est-il atteint ?",
+          "options": [
+            "À la première vente toujours",
+            "Quand la contribution couvre les coûts fixes",
+            "Quand le chiffre d’affaires est nul"
+          ],
+          "correct": 1,
+          "explanation": "La somme des contributions doit couvrir les charges fixes."
+        }
+      ],
+      "pitfall": "Une prévision de ventes ne garantit pas un encaissement immédiat.",
+      "summary": "Séparez rentabilité et calendrier de trésorerie.",
+      "video": {
+        "id": "FVP1tF0P3BI",
+        "title": "Start-Up Financials: Cash Flow Forecast",
+        "author": "City of Toronto Business",
+        "url": "https://www.youtube.com/watch?v=FVP1tF0P3BI"
+      }
+    }
+  },
+  "11-5": {
+    "title": "Expérimentation du produit",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les hypothèses de marché.",
+      "objective": "Concevoir une expérience autour d’un produit minimum viable.",
+      "introduction": "Un produit minimum viable permet de tester une hypothèse importante avec un investissement limité. Une expérience précise la population, la mesure et le seuil de décision. Un prototype peut tester la compréhension avant une version complète. Les résultats orientent la décision suivante.",
+      "theory": "Une expérience utile isole une hypothèse suffisamment précise pour être réfutée. Définissez le comportement observé et les conditions du test. Un résultat peut conduire à poursuivre, modifier ou abandonner une proposition. Notez les biais de sélection et les limites de mesure.",
+      "example": "Une école présente un programme pilote et mesure combien de visiteurs demandent une séance. Le seuil est défini avant la collecte.",
+      "code": "",
+      "diagram": "hypothèse → expérience → mesure → décision",
+      "practice": "Écrivez une hypothèse et un critère de décision pour un atelier du soir.",
+      "solution": "Précisez le public, l’offre et le nombre de demandes attendu. Comparez les résultats au seuil puis notez les limites.",
+      "challenge": "Une page pilote reçoit 4 demandes sur 80 visites. Comparez à un seuil de 8 %.",
+      "challengeSolution": "Le taux vaut 5 %, inférieur au seuil. Examinez les retours avant de décider de modifier l’offre.",
+      "questions": [
+        {
+          "prompt": "Que doit préciser une expérience ?",
+          "options": [
+            "Un succès garanti",
+            "Une hypothèse et une mesure",
+            "Seulement un logo"
+          ],
+          "correct": 1,
+          "explanation": "La mesure permet de confronter l’hypothèse."
+        },
+        {
+          "prompt": "Pourquoi définir le seuil avant le test ?",
+          "options": [
+            "Pour limiter une interprétation opportuniste",
+            "Pour garantir la demande",
+            "Pour éliminer toute incertitude"
+          ],
+          "correct": 0,
+          "explanation": "Un critère préalable rend la décision explicite."
+        }
+      ],
+      "pitfall": "Un petit pilote ne prouve pas à lui seul la viabilité à grande échelle.",
+      "summary": "Testez une hypothèse à la fois et documentez les résultats.",
+      "video": {
+        "id": "xxjbxk8dUqI",
+        "title": "The Lean Approach: Minimum Viable Products",
+        "author": "Kauffman FoundersSchool",
+        "url": "https://www.youtube.com/watch?v=xxjbxk8dUqI"
+      }
+    }
+  },
+  "12-1": {
+    "title": "Structure d’un récit",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Aimer lire des récits courts.",
+      "objective": "Construire une intrigue avec tension et résolution.",
+      "introduction": "Une intrigue relie des événements par des causes et conséquences. Un personnage poursuit un objectif et rencontre des obstacles. Une structure en trois actes peut organiser mise en place, confrontation et résolution. Chaque scène modifie la situation narrative.",
+      "theory": "Un événement déclencheur perturbe la situation initiale. Les décisions du personnage entraînent de nouvelles contraintes. Un point culminant met le conflit principal à l’épreuve. La résolution montre les conséquences de la décision et peut laisser certaines questions secondaires ouvertes.",
+      "example": "Une étudiante cherche un manuscrit perdu avant une exposition. Chaque découverte change sa décision et prépare la résolution.",
+      "code": "",
+      "diagram": "situation → déclencheur → obstacles → décision → conséquences",
+      "practice": "Résumez une histoire en trois actes avec un objectif et deux obstacles.",
+      "solution": "Présentez le personnage et son but, développez deux obstacles liés puis montrez une décision finale et sa conséquence.",
+      "challenge": "Une musicienne doit choisir entre deux répétitions incompatibles. Construisez un conflit.",
+      "challengeSolution": "Donnez à chaque choix une conséquence et faites découler la scène finale de sa décision.",
+      "questions": [
+        {
+          "prompt": "Qu’est-ce qui relie une intrigue ?",
+          "options": [
+            "Une liste aléatoire de noms",
+            "La longueur seule",
+            "Des liens de cause et conséquence"
+          ],
+          "correct": 2,
+          "explanation": "Les événements modifient les possibilités suivantes."
+        },
+        {
+          "prompt": "Quel est le rôle d’un obstacle ?",
+          "options": [
+            "Garantir la fin heureuse",
+            "Mettre le but à l’épreuve",
+            "Remplacer le personnage"
+          ],
+          "correct": 1,
+          "explanation": "Il crée une tension entre désir et action."
+        }
+      ],
+      "pitfall": "Une succession chronologique sans lien peut manquer de cohérence.",
+      "summary": "Une intrigue articule objectifs, obstacles et conséquences.",
+      "video": {
+        "id": "8wivxwizMoU",
+        "title": "Learn Story Structure: Creative Writing Lessons by the Write Channel",
+        "author": "The Write Channel with Nicola Monaghan",
+        "url": "https://www.youtube.com/watch?v=8wivxwizMoU"
+      }
+    }
+  },
+  "12-2": {
+    "title": "Construction des personnages",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les éléments d’une intrigue.",
+      "objective": "Définir désir, contradiction et évolution d’un personnage.",
+      "introduction": "Un personnage se révèle par ses choix, actions et paroles. Son désir explicite peut entrer en conflit avec ses valeurs. Une motivation explique ses décisions sans les rendre toutes prévisibles. Un arc décrit une évolution au fil des événements.",
+      "theory": "Une fiche de personnage peut préciser désir, peur, ressources et contradictions. Ces éléments deviennent lisibles quand ils influencent une action. Évitez de tout expliquer dès l’introduction. Laissez le lecteur inférer certaines motivations à travers les conséquences des choix.",
+      "example": "Une bibliothécaire veut préserver un fonds mais doit accepter son partage pour le sauver. Ses décisions révèlent sa tension intérieure.",
+      "code": "",
+      "diagram": "désir + contrainte → choix → conséquence → évolution",
+      "practice": "Écrivez trois choix d’un personnage confronté à un conflit de valeurs.",
+      "solution": "Donnez à chaque choix un coût. Montrez comment la décision finale diffère de sa réaction initiale.",
+      "challenge": "Un personnage généreux refuse une demande d’aide. Rendez ce choix cohérent.",
+      "challengeSolution": "Donnez une contrainte crédible et montrez le coût émotionnel du refus.",
+      "questions": [
+        {
+          "prompt": "Que révèle une décision sous contrainte ?",
+          "options": [
+            "Le nombre de chapitres",
+            "Les valeurs mises en jeu",
+            "Seulement la taille du décor"
+          ],
+          "correct": 1,
+          "explanation": "Les choix rendent les motivations observables."
+        },
+        {
+          "prompt": "Un arc exige-t-il toujours une transformation totale ?",
+          "options": [
+            "Non",
+            "Oui toujours",
+            "Seulement en première personne"
+          ],
+          "correct": 0,
+          "explanation": "Une évolution peut être subtile ou confirmer une conviction."
+        }
+      ],
+      "pitfall": "Accumuler des traits sans les montrer rend le personnage abstrait.",
+      "summary": "Les actions donnent vie aux motivations.",
+      "video": {
+        "id": "YT9rCcH4vkU",
+        "title": "Character Writing 101: Building a Character From Scratch! | Narrative Academy",
+        "author": "TheStarfishface",
+        "url": "https://www.youtube.com/watch?v=YT9rCcH4vkU"
+      }
+    }
+  },
+  "12-3": {
+    "title": "Écrire des dialogues",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les personnages et la scène.",
+      "objective": "Écrire un échange avec intention et sous-texte.",
+      "introduction": "Le dialogue fait entendre des paroles situées. Chaque interlocuteur poursuit une intention. Le sous-texte désigne ce qui est suggéré sans être dit directement. Les gestes et silences peuvent modifier la lecture d’une réplique.",
+      "theory": "Un dialogue efficace modifie une relation ou une situation. Les personnages peuvent répondre indirectement pour éviter un sujet. Alternez paroles et gestes lorsque le geste apporte une information. Lisez à voix haute pour entendre répétitions et rythmes artificiels.",
+      "example": "« Tu pars déjà ? » peut exprimer une demande de rester. Le contexte et la réaction du personnage donnent son sens à la phrase.",
+      "code": "",
+      "diagram": "intention A ↔ réplique ↔ intention B",
+      "practice": "Écrivez six répliques entre deux amis qui évitent de parler d’un départ.",
+      "solution": "Donnez une intention différente à chacun. Ajoutez un geste significatif et retirez les explications que l’échange rend déjà visibles.",
+      "challenge": "Écrivez une demande de prêt refusée sans employer le mot non.",
+      "challengeSolution": "Faites comprendre le refus par une réponse et une action cohérentes avec le contexte.",
+      "questions": [
+        {
+          "prompt": "Qu’est-ce que le sous-texte ?",
+          "options": [
+            "Le sens implicite de l’échange",
+            "Le titre du chapitre",
+            "Une faute de frappe"
+          ],
+          "correct": 0,
+          "explanation": "Il émerge des intentions et du contexte."
+        },
+        {
+          "prompt": "Pourquoi varier les voix ?",
+          "options": [
+            "Pour rendre chaque phrase obscure",
+            "Pour supprimer le contexte",
+            "Pour distinguer les personnages"
+          ],
+          "correct": 2,
+          "explanation": "Le vocabulaire et le rythme contribuent à leur singularité."
+        }
+      ],
+      "pitfall": "Un dialogue qui explique tout peut sonner artificiel.",
+      "summary": "Une réplique agit dans une situation et peut suggérer davantage.",
+      "video": {
+        "id": "tCZSndWrZZM",
+        "title": "How to Write GREAT Dialogue",
+        "author": "Abbie Emmons",
+        "url": "https://www.youtube.com/watch?v=tCZSndWrZZM"
+      }
+    }
+  },
+  "12-4": {
+    "title": "Point de vue narratif",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Connaître les bases de la narration.",
+      "objective": "Comparer première et troisième personne avec focalisation.",
+      "introduction": "La personne grammaticale décrit la forme du récit. La focalisation détermine les informations accessibles. Une troisième personne limitée suit souvent l’expérience d’un personnage. Un narrateur à la première personne peut ignorer ou interpréter certains faits.",
+      "theory": "Un narrateur peut raconter après les faits ou au moment de leur déroulement. La distance temporelle influence ce qu’il sait. Une perspective limitée retient certaines informations et crée des attentes. Vérifiez que les pensées attribuées aux autres personnages restent accessibles selon la perspective choisie.",
+      "example": "« Je craignais son retour » donne accès à une pensée. « Elle craignait son retour » peut garder la même focalisation à la troisième personne.",
+      "code": "",
+      "diagram": "événement → perception → narration → lecture",
+      "practice": "Réécrivez une scène de cinq phrases de la première à la troisième personne limitée.",
+      "solution": "Conservez les informations perçues par le personnage. Modifiez pronoms et accords sans ajouter les pensées des autres.",
+      "challenge": "Décrivez une arrivée tardive du point de vue de deux personnages.",
+      "challengeSolution": "Chaque version doit conserver les faits observables mais varier les informations et interprétations accessibles.",
+      "questions": [
+        {
+          "prompt": "Personne et focalisation sont-elles identiques ?",
+          "options": [
+            "Oui toujours",
+            "Seulement au passé",
+            "Non"
+          ],
+          "correct": 2,
+          "explanation": "La grammaire et l’accès à l’information sont distincts."
+        },
+        {
+          "prompt": "Que limite une focalisation interne ?",
+          "options": [
+            "Le nombre de dialogues",
+            "L’information à l’expérience suivie",
+            "La longueur à dix lignes"
+          ],
+          "correct": 1,
+          "explanation": "Elle organise ce que le lecteur peut connaître."
+        }
+      ],
+      "pitfall": "Un changement involontaire de point de vue peut troubler la lecture.",
+      "summary": "Choisissez une perspective cohérente avec l’effet recherché.",
+      "video": {
+        "id": "B5vEfuLS2Qc",
+        "title": "First person vs. Second person vs. Third person - Rebekah Bergman",
+        "author": "TED-Ed",
+        "url": "https://www.youtube.com/watch?v=B5vEfuLS2Qc"
+      }
+    }
+  },
+  "12-5": {
+    "title": "Révision d’un manuscrit",
+    "minutes": 25,
+    "content": {
+      "format": "learnova.lesson.v1",
+      "prerequisites": "Disposer d’un premier brouillon.",
+      "objective": "Réviser structure, scènes et phrases par passes.",
+      "introduction": "La révision examine d’abord les enjeux et la structure. Une passe de scène vérifie objectif, conflit et changement. La correction de style affine clarté et rythme. La relecture finale traite accords et ponctuation après les changements majeurs.",
+      "theory": "Un journal de révision garde les objectifs de chaque passe. Commencez par vérifier la causalité et les enjeux. Examinez ensuite le rythme des scènes et les transitions. Gardez la correction typographique pour la fin, lorsque les déplacements et suppressions sont stabilisés.",
+      "example": "Un chapitre répétant une information peut être fusionné avec une scène où elle entraîne une décision. La correction des phrases vient après ce choix.",
+      "code": "",
+      "diagram": "brouillon → structure → scènes → style → relecture",
+      "practice": "Préparez un plan de révision pour un récit de trois scènes.",
+      "solution": "Résumez chaque scène et sa conséquence, repérez répétitions et lacunes, réordonnez si nécessaire puis révisez les phrases.",
+      "challenge": "Repérez une scène qui ne change aucune situation. Comment la réviser ?",
+      "challengeSolution": "Ajoutez une décision utile, fusionnez son information avec une autre scène ou retirez-la après vérification des conséquences.",
+      "questions": [
+        {
+          "prompt": "Quelle passe vient généralement en premier ?",
+          "options": [
+            "La mise en page seule",
+            "La structure",
+            "La ponctuation finale"
+          ],
+          "correct": 1,
+          "explanation": "Les changements structurels peuvent déplacer des phrases."
+        },
+        {
+          "prompt": "Comment vérifier une coupe ?",
+          "options": [
+            "Relire les conséquences narratives",
+            "Compter seulement les mots retirés",
+            "Effacer toute transition"
+          ],
+          "correct": 0,
+          "explanation": "Une coupe doit préserver la compréhension et la causalité."
+        }
+      ],
+      "pitfall": "Corriger chaque phrase avant de stabiliser l’intrigue peut multiplier le travail.",
+      "summary": "Révisez du général au détail et relisez le résultat.",
+      "video": {
+        "id": "-Q31aENPBJI",
+        "title": "How to turn your messy first draft into something actually worth reading",
+        "author": "Abbie Emmons",
+        "url": "https://www.youtube.com/watch?v=-Q31aENPBJI"
+      }
+    }
+  }
+}

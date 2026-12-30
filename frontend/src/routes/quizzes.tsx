@@ -1,0 +1,7 @@
+import {LearningLoading} from '@/components/learnova/loading';
+import {createFileRoute,Link} from '@tanstack/react-router';
+import {ClipboardCheck,ArrowRight} from 'lucide-react';
+import {DashboardLayout,Page,Heading,metadata,Empty} from '@/components/learnova/common';
+import {useDemo} from '@/context/demo';
+export const Route=createFileRoute('/quizzes')({head:()=>metadata('A little knowledge check'),component:Quizzes});
+function Quizzes(){const d=useDemo();const mine=d.courses.filter(c=>d.enrolled.includes(c.id)&&c.questions.length);if(d.loading)return <DashboardLayout><Page><LearningLoading /></Page></DashboardLayout>;return <DashboardLayout><Page><Heading eyebrow="PUT YOUR KNOWLEDGE TO WORK" title="A little check. A lot of confidence." description="Discover what’s clicked, and what’s worth another look."/>{mine.length?<div className="quiz-list">{mine.map(c=><div className="panel" key={c.id}><ClipboardCheck size={34}/><div><h3>{c.title}</h3><p>{c.questions.length} questions · Pass with 70%{d.scores[c.id]!==undefined?` · Last score: ${d.scores[c.id]}%`:''}</p><Link className="btn subtle small" to="/quiz/$courseId" params={{courseId:c.id}}>{d.scores[c.id]!==undefined?'Try again':'Start knowledge check'} <ArrowRight size={15}/></Link></div></div>)}</div>:<Empty title="Your first knowledge check is waiting." description="Enroll in a course to explore its quiz."/>}</Page></DashboardLayout>}

@@ -1,0 +1,9 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.0">
+ <persistence-unit name="progressPU" transaction-type="RESOURCE_LOCAL">
+  <class>tn.formation.progress.model.CourseProgress</class>
+  <properties>
+   <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/progress_db"/>
+   <property name="hibernate.hbm2ddl.auto" value="update"/>
+  </properties>
+ </persistence-unit>
+</persistence>
